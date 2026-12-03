@@ -1,30 +1,390 @@
 {
-  "generated_at": "2026-12-03T16:13:32.626233+00:00",
-  "article_count": 272,
+  "generated_at": "2026-12-03T22:07:34.779285+00:00",
+  "article_count": 270,
   "articles": [
     {
-      "title": "Federal government unveils $60-million Atlantic salmon conservation fund",
-      "link": "https://globalnews.ca/news/12177165/atlantic-salmon-conservation-fund/",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "published": "2026-12-03T22:01:10+00:00"
+    },
+    {
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "science",
+      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "published": "2026-12-03T22:01:10+00:00"
+    },
+    {
+      "title": "Ontario to allow billboard advertising along rail corridors in Toronto",
+      "link": "https://globalnews.ca/news/12177984/ontario-to-allow-billboard-advertising-along-rail-corridors-in-toronto/",
       "source": "Global News",
       "category": "canada",
-      "summary": "Ottawa has announced a $60-million fund aimed at supporting the restoration of wild Atlantic salmon on Canada's East Coast and in Quebec.",
-      "published": "2026-12-03T16:11:19+00:00"
+      "summary": "The changes are part of a large omnibus bill introduced by Red Tape Reduction Minister Andrea Khanjin that seeks to speed up the permitting across all ministries.",
+      "published": "2026-12-03T21:53:25+00:00"
+    },
+    {
+      "title": "Bill C-39 will soon be law. Here’s what it means for strikes in Canada",
+      "link": "https://globalnews.ca/news/12177632/bill-c39-strike-impact/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "Union leaders warn that codifying the federal minister’s powers to end labour disputes will dilute their leverage at the bargaining table.",
+      "published": "2026-12-03T21:50:15+00:00"
+    },
+    {
+      "title": "Bill C-39 will soon be law. Here’s what it means for strikes in Canada",
+      "link": "https://globalnews.ca/news/12177632/bill-c39-strike-impact/",
+      "source": "Global News",
+      "category": "politics",
+      "summary": "Union leaders warn that codifying the federal minister’s powers to end labour disputes will dilute their leverage at the bargaining table.",
+      "published": "2026-12-03T21:50:15+00:00"
+    },
+    {
+      "title": "B.C. government adds support for Vancouver to host multinational defence bank",
+      "link": "https://globalnews.ca/news/12177650/bc-government-support-vancouver-host-multinational-defence-bank/",
+      "source": "Global News",
+      "category": "bc",
+      "summary": "\"We're Canada's gateway to the Asia-Pacific with strategic connections to the Arctic and, of course, Europe,\" B.C. Premier Lorne Doerkson said on Thursday.",
+      "published": "2026-12-03T21:38:55+00:00"
+    },
+    {
+      "title": "B.C. government adds support for Vancouver to host multinational defence bank",
+      "link": "https://globalnews.ca/news/12177650/bc-government-support-vancouver-host-multinational-defence-bank/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "\"We're Canada's gateway to the Asia-Pacific with strategic connections to the Arctic and, of course, Europe,\" B.C. Premier Lorne Doerkson said on Thursday.",
+      "published": "2026-12-03T21:38:55+00:00"
+    },
+    {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "published": "2026-12-03T21:35:35+00:00"
+    },
+    {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "technology",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "published": "2026-12-03T21:35:35+00:00"
+    },
+    {
+      "title": "TFSA limit rises to $7,500 in 2027: What it means for your contribution room",
+      "link": "https://www.moneysense.ca/save/tfsa-contribution-limit-2027/",
+      "source": "MoneySense",
+      "category": "markets",
+      "summary": "The CRA lists the 2027 TFSA limit at $7,500, up from $7,000. See how much total contribution room you could have and how to avoid over-contributing. The post TFSA limit rises to $7,500 in 2027: What it means for your…",
+      "published": "2026-12-03T21:31:21+00:00"
+    },
+    {
+      "title": "Halifax land expropriations renew calls for public consultation on transit project",
+      "link": "https://globalnews.ca/news/12177729/robie-street-transit-priority-corridor-expropriation/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "Thirty of 33 property transactions have been completed, and a community legal aid worker says just under 50 people have been displaced.",
+      "published": "2026-12-03T21:26:25+00:00"
+    },
+    {
+      "title": "Ottawa Redblacks hire former Winnipeg Blue Bombers head coach Mike O’Shea",
+      "link": "https://globalnews.ca/news/12177887/ottawa-redblacks-hire-former-winnipeg-blue-bombers-head-coach-mike-oshea/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "On the same day the Blue Bombers introduced their new head coach, the RedBlacks hired the man Anthony Calvillo replaced.",
+      "published": "2026-12-03T21:15:31+00:00"
+    },
+    {
+      "title": "How to secure your company in the era of cyber-insecurity",
+      "link": "https://betakit.com/how-to-secure-your-company-in-the-era-of-cyber-insecurity/",
+      "source": "BetaKit",
+      "category": "technology",
+      "summary": "Experts weigh in on how companies can ensure they’re not at the centre of the next cyberattack. The post How to secure your company in the era of cyber-insecurity first appeared on BetaKit.",
+      "published": "2026-12-03T21:11:48+00:00"
+    },
+    {
+      "title": "CRA shares 2027 federal income tax brackets",
+      "link": "https://www.moneysense.ca/save/2027-tax-brackets-canada/",
+      "source": "MoneySense",
+      "category": "markets",
+      "summary": "Federal tax brackets rise on Jan. 1, 2027. See the new income thresholds, the basic personal amount, and what the change means for your tax bill. The post CRA shares 2027 federal income tax brackets appeared first on…",
+      "published": "2026-12-03T20:59:32+00:00"
+    },
+    {
+      "title": "Man accused of stealing $70K worth of Pokémon collectibles: Winnipeg police",
+      "link": "https://globalnews.ca/news/12177647/pokemon-collectibles-theft-winnipeg/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "A 43-year-old man is facing charges after allegedly staying inside a shop after it closed and stealing $70,000 worth of goods, Winnipeg police said.",
+      "published": "2026-12-03T20:59:03+00:00"
+    },
+    {
+      "title": "Chef on life support after alleged assault by teens on New York subway",
+      "link": "https://globalnews.ca/news/12177626/chef-life-support-alleged-assault-new-york-subway/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "Three minors, a 17-year-old boy, a 16-year-old girl and a 12-year-old boy, have been charged with attempted murder in connection with Jacky Jie Cali Liang's alleged assault.",
+      "published": "2026-12-03T20:44:47+00:00"
+    },
+    {
+      "title": "Toronto police arrest 17-year-old in shooting that killed two teens, injured another",
+      "link": "https://globalnews.ca/news/12177765/toronto-police-arrest-17-year-old-in-shooting-that-killed-two-teens-injured-another/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "The shooting happened on Nov. 22 outside a Scarborough gas station, where three 16-year-old boys were found with gunshot wounds.",
+      "published": "2026-12-03T20:43:01+00:00"
+    },
+    {
+      "title": "Decades old ‘mummified’ remains of hiker found on melting Swiss glacier",
+      "link": "https://globalnews.ca/news/12177577/body-found-glacier-switzerland/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "The man was discovered dressed in a red neckerchief, a shirt, knickerbocker trousers made of loden fabric, woolen knee socks and nail-studded mountain boots.",
+      "published": "2026-12-03T20:29:00+00:00"
+    },
+    {
+      "title": "AI minister says Canada urgently needs global safety board",
+      "link": "https://globalnews.ca/news/12177718/canada-ai-cyberattacks/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "Prime Minister Mark Carney and Artificial Intelligence Minister Evan Solomon have both been pushing the idea of a 'global technology stability board' internationally.",
+      "published": "2026-12-03T20:28:47+00:00"
+    },
+    {
+      "title": "AI minister says Canada urgently needs global safety board",
+      "link": "https://globalnews.ca/news/12177718/canada-ai-cyberattacks/",
+      "source": "Global News",
+      "category": "politics",
+      "summary": "Prime Minister Mark Carney and Artificial Intelligence Minister Evan Solomon have both been pushing the idea of a 'global technology stability board' internationally.",
+      "published": "2026-12-03T20:28:47+00:00"
+    },
+    {
+      "title": "Vrbo Will Auto-Enroll Hosts in New Rate Match Program",
+      "link": "https://skift.com/2026/12/03/vrbo-will-auto-enroll-hosts-in-new-rate-match-program/",
+      "source": "Skift",
+      "category": "travel",
+      "summary": "Rate Match looks like Vrbo getting much of what a now-withdrawn rate parity clause was meant to deliver, through a different route. The clause made matching prices a contractual obligation. Rate Match makes it an…",
+      "published": "2026-12-03T20:12:25+00:00"
+    },
+    {
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "published": "2026-12-03T20:08:37+00:00"
+    },
+    {
+      "title": "Watch: World's largest wildlife crossing opens in California",
+      "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "science",
+      "summary": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
+      "published": "2026-12-03T20:03:29+00:00"
+    },
+    {
+      "title": "B.C. government asks Canada Supreme Court to adjourn DRIPA case",
+      "link": "https://globalnews.ca/news/12177452/bc-government-asks-canada-supreme-court-adjourn-dripa-case/",
+      "source": "Global News",
+      "category": "bc",
+      "summary": "One year ago, B.C.'s Court of Appeal found the system conflicts with the Declaration on the Rights of Indigenous Peoples Act (DRIPA).",
+      "published": "2026-12-03T19:55:31+00:00"
+    },
+    {
+      "title": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
+      "link": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "medical",
+      "summary": "A group of institutional investors has filed shareholder proposals asking some of the largest drugmakers to disclose how they determine R&D spending for newly launched medicines.",
+      "published": "2026-12-03T19:38:50+00:00"
+    },
+    {
+      "title": "Edmonton gets one last look at Ovechkin",
+      "link": "https://globalnews.ca/news/12177620/edmonton-gets-one-last-look-at-ovechkin/",
+      "source": "Global News",
+      "category": "bc",
+      "summary": "Twenty years after Alex Ovechkin first played in Edmonton, the NHL's all-time leading goal-scorer returned to the Alberta capital Thursday to say goodbye.",
+      "published": "2026-12-03T19:27:02+00:00"
+    },
+    {
+      "title": "Ottawa’s push to restrict betting ads ramps up pressure on Ontario",
+      "link": "https://globalnews.ca/news/12177556/ontairo-betting-ads-ottawa/",
+      "source": "Global News",
+      "category": "politics",
+      "summary": "If federal legislation passes, it’s possible Ontario will end up having to limit how many sports betting advertisements air during sports broadcasts.",
+      "published": "2026-12-03T19:21:43+00:00"
+    },
+    {
+      "title": "Feds hire Wealthsimple CTO for executive role at Digital Transformation Canada",
+      "link": "https://betakit.com/feds-hire-wealthsimple-cto-for-executive-role-at-digital-transformation-canada/",
+      "source": "BetaKit",
+      "category": "technology",
+      "summary": "Diederik van Liere will serve as chief product and technology officer at the government’s new digital agency. The post Feds hire Wealthsimple CTO for executive role at Digital Transformation Canada first appeared on…",
+      "published": "2026-12-03T19:18:01+00:00"
+    },
+    {
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "published": "2026-12-03T19:10:57+00:00"
+    },
+    {
+      "title": "Alberta government opposed to Quebecor’s proposed takeover of Telus",
+      "link": "https://globalnews.ca/news/12177462/alberta-government-quebecor-telus-takeover/",
+      "source": "Global News",
+      "category": "bc",
+      "summary": "Alberta argues a takeover 'risks eliminating an independent competitor, while exposing Albertans to higher prices, reduced investment and further losses of well-paid employment.'",
+      "published": "2026-12-03T19:05:30+00:00"
+    },
+    {
+      "title": "Alberta government opposed to Quebecor’s proposed takeover of Telus",
+      "link": "https://globalnews.ca/news/12177462/alberta-government-quebecor-telus-takeover/",
+      "source": "Global News",
+      "category": "politics",
+      "summary": "Alberta argues a takeover 'risks eliminating an independent competitor, while exposing Albertans to higher prices, reduced investment and further losses of well-paid employment.'",
+      "published": "2026-12-03T19:05:30+00:00"
+    },
+    {
+      "title": "Penticton trial explores psilocybin as a potential treatment for PTSD",
+      "link": "https://globalnews.ca/news/12176604/penticton-trial-explores-psilocybin-as-a-potential-treatment-for-ptsd/",
+      "source": "Global News",
+      "category": "bc",
+      "summary": "A clinical trial in Penticton is investigating A synthetic form of psilocybin could one day offer another treatment option for people living with post-traumatic stress disorder.",
+      "published": "2026-12-03T19:03:23+00:00"
+    },
+    {
+      "title": "China seeks to regulate relationships between humans and robots",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "published": "2026-12-03T18:53:03+00:00"
+    },
+    {
+      "title": "China seeks to regulate relationships between humans and robots",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "technology",
+      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "published": "2026-12-03T18:53:03+00:00"
+    },
+    {
+      "title": "Nick Reiner plans to sue his psychiatrist for alleged malpractice",
+      "link": "https://globalnews.ca/news/12177328/nick-reiner-plans-to-sue-psychiatrist-alleged-malpractice/",
+      "source": "Global News",
+      "category": "entertainment",
+      "summary": "The court filing alleged that Nick and the Reiner family 'suffered grave harm as a result of the psychiatrist’s misconduct, culminating in the deaths of Nick’s parents.'",
+      "published": "2026-12-03T18:50:58+00:00"
+    },
+    {
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+      "published": "2026-12-03T18:50:25+00:00"
+    },
+    {
+      "title": "S&P/TSX composite down in late-morning trading, U.S. stock markets mixed",
+      "link": "https://www.moneysense.ca/news/canada-stock-index-tsx-us-market-dec-3-2026/",
+      "source": "MoneySense",
+      "category": "markets",
+      "summary": "Canada's main stock index was down in morning trading due to losses from telecoms and financial sectors while U.S. markets are mixed. The post S&P/TSX composite down in late-morning trading, U.S. stock markets mixed…",
+      "published": "2026-12-03T18:50:23+00:00"
+    },
+    {
+      "title": "Canada ‘on track’ to cut emissions but won’t reach climate goals: Carney",
+      "link": "https://globalnews.ca/news/12177408/canada-climate-target/",
+      "source": "Global News",
+      "category": "politics",
+      "summary": "Prime Minister Mark Carney says Canada won't meet the 2030 emissions targets submitted under the UN climate agreement five years ago.",
+      "published": "2026-12-03T18:45:28+00:00"
+    },
+    {
+      "title": "Unusual yellow warning for fog could cause longer journey times",
+      "link": "https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "science",
+      "summary": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
+      "published": "2026-12-03T18:34:15+00:00"
+    },
+    {
+      "title": "How is El Niño impacting global weather?",
+      "link": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "science",
+      "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+      "published": "2026-12-03T18:02:08+00:00"
+    },
+    {
+      "title": "What is the threat to online security and how worried should we be?",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "technology",
+      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "published": "2026-12-03T17:33:59+00:00"
+    },
+    {
+      "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
+      "link": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "science",
+      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+      "published": "2026-12-03T17:14:10+00:00"
+    },
+    {
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "published": "2026-12-03T16:46:35+00:00"
+    },
+    {
+      "title": "When over-contributing to a spousal RRSP can pay off",
+      "link": "https://www.moneysense.ca/save/spousal-rrsp-contributions-rules-about-overcontributing/",
+      "source": "MoneySense",
+      "category": "markets",
+      "summary": "If your spouse is not yet 71, you can still make contributions and claim a tax deduction. In fact, it may make sense to contribute too much and pay the penalty. The post When over-contributing to a spousal RRSP can pay…",
+      "published": "2026-12-03T16:45:28+00:00"
+    },
+    {
+      "title": "Breach to government military export system considered serious, says cybersecurity agency",
+      "link": "https://www.cbc.ca/news/politics/ai-hack-government-websites-defence-export-control-system-9.7447074?cmp=rss",
+      "source": "CBC News",
+      "category": "politics",
+      "summary": "The cyberattack that hit a government of Canada portal containing sensitive military and commercial information is considered a serious breach but appears contained to one department, according to an update from the…",
+      "published": "2026-12-03T16:36:43+00:00"
+    },
+    {
+      "title": "Coroner investigating after Squamish house fire",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/house-fire-squamish-third-avenue-9.7447013?cmp=rss",
+      "source": "CBC News",
+      "category": "bc",
+      "summary": "Squamish Fire Rescue responded to a property at Third Avenue and Winnipeg Street at 9:08 p.m. PT Wednesday. Crews were able to get the fire under control by 11 p.m.",
+      "published": "2026-12-03T16:26:00+00:00"
+    },
+    {
+      "title": "STAT+: Hospital use of generative AI explodes, data show",
+      "link": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "medical",
+      "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
+      "published": "2026-12-03T16:25:47+00:00"
     },
     {
       "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
       "link": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
       "source": "STAT News",
       "category": "medical",
-      "summary": "Growing numbers of cosmetic clinics and med spas are marketing unproven exosome treatments despite FDA warnings about potential harm",
+      "summary": "Growing numbers of cosmetic clinics and med spas are marketing unproven exosome treatments despite FDA warnings about potential harm.",
       "published": "2026-12-03T16:00:00+00:00"
-    },
-    {
-      "title": "Bitcoin price plummets as encryption cybersecurity fears mount",
-      "link": "https://globalnews.ca/news/12177000/bitcoin-encryption-cybersecurity-fears/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "Bitcoin values were dropping sharply early Thursday after some major U.S. tech companies and government agencies raised concerns about the reliability of traditional cybersecurity.",
-      "published": "2026-12-03T15:44:08+00:00"
     },
     {
       "title": "Elle Fanning announces engagement to boyfriend Gus Wenner",
@@ -35,12 +395,12 @@
       "published": "2026-12-03T15:40:10+00:00"
     },
     {
-      "title": "Elle Fanning announces engagement to boyfriend Gus Wenner",
-      "link": "https://globalnews.ca/news/12177005/elle-fanning-engaged-gus-wenner/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "The 'Maleficent' actor shared the news of her engagement to the Rolling Stone executive chairman in an Instagram post with the caption, 'Forever.'",
-      "published": "2026-12-03T15:40:10+00:00"
+      "title": "Carney's key major projects bill passes House despite heavy criticism",
+      "link": "https://www.cbc.ca/news/politics/final-vote-major-projects-bill-house-9.7446931?cmp=rss",
+      "source": "CBC News",
+      "category": "politics",
+      "summary": "The federal government's latest major projects legislation passed in the House of Commons despite pushback from opposition parties, environmental groups and labour unions — and concerns from some Liberal MPs.",
+      "published": "2026-12-03T15:37:20+00:00"
     },
     {
       "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds",
@@ -59,6 +419,30 @@
       "published": "2026-12-03T15:35:51+00:00"
     },
     {
+      "title": "Meta agrees to communicate better with Canadians locked out of Facebook, Instagram accounts",
+      "link": "https://www.cbc.ca/news/business/meta-facebook-instagram-locked-accounts-privacy-commissioner-9.7446917?cmp=rss",
+      "source": "CBC News",
+      "category": "canada",
+      "summary": "The federal privacy commissioner says Meta has signed a compliance letter committing to communicate better with Canadians after 60 complaints from people who were locked out of accounts.",
+      "published": "2026-12-03T15:32:49+00:00"
+    },
+    {
+      "title": "Meta agrees to communicate better with Canadians locked out of Facebook, Instagram accounts",
+      "link": "https://www.cbc.ca/news/business/meta-facebook-instagram-locked-accounts-privacy-commissioner-9.7446917?cmp=rss",
+      "source": "CBC News",
+      "category": "politics",
+      "summary": "The federal privacy commissioner says Meta has signed a compliance letter committing to communicate better with Canadians after 60 complaints from people who were locked out of accounts.",
+      "published": "2026-12-03T15:32:49+00:00"
+    },
+    {
+      "title": "Meta agrees to communicate better with Canadians locked out of Facebook, Instagram accounts",
+      "link": "https://www.cbc.ca/news/business/meta-facebook-instagram-locked-accounts-privacy-commissioner-9.7446917?cmp=rss",
+      "source": "CBC News",
+      "category": "markets",
+      "summary": "The federal privacy commissioner says Meta has signed a compliance letter committing to communicate better with Canadians after 60 complaints from people who were locked out of accounts.",
+      "published": "2026-12-03T15:32:49+00:00"
+    },
+    {
       "title": "The project mapping out NI's coastlines for future generations",
       "link": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -75,14 +459,6 @@
       "published": "2026-12-03T15:32:13+00:00"
     },
     {
-      "title": "Human remains found off Lake Erie in 1982 identified as missing Ontario man",
-      "link": "https://globalnews.ca/news/12176993/robert-asher-lake-erie-remains-identified/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "Ontario Provincial Police announced Thursday the remains belong to Robert Asher. His cause of death was determined to be drowning, but foul play has not been ruled out.",
-      "published": "2026-12-03T15:30:32+00:00"
-    },
-    {
       "title": "Skift Aviation Forum 2026 Roundtable: The Seat Is Perfectly Priced. The Customer Isn’t",
       "link": "https://skift.com/2026/12/03/skift-aviation-forum-2026-roundtable-the-seat-is-perfectly-priced-the-customer-isnt/",
       "source": "Skift",
@@ -97,22 +473,6 @@
       "category": "world",
       "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
       "published": "2026-12-03T15:17:53+00:00"
-    },
-    {
-      "title": "Call of the Wilde: Montreal Canadiens lose a sixth straight falling to the Tampa Bay Lightning",
-      "link": "https://globalnews.ca/news/12175546/call-of-the-wilde-montreal-canadiens-lose-a-sixth-straight-falling-to-the-tampa-bay-lightning/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "The Montreal Canadiens needed a win and to feast on the injury riddled Tampa Bay Lightning, but they struggled on offence again losing 2-1.",
-      "published": "2026-12-03T15:11:46+00:00"
-    },
-    {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "world",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "published": "2026-12-03T15:10:27+00:00"
     },
     {
       "title": "Why tech professionals are heading to the airport",
@@ -139,12 +499,28 @@
       "published": "2026-12-03T14:55:41+00:00"
     },
     {
-      "title": "A Canadian family of 4 could pay $600 more for groceries in 2027: report",
-      "link": "https://globalnews.ca/news/12177015/food-prices-2027/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "Canada’s Food Price Report for 2027 predicts that an average family of four in Canada will end up spending $17,826 on groceries next year, an increase of $602.83.",
-      "published": "2026-12-03T14:53:31+00:00"
+      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "link": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
+      "published": "2026-12-03T14:52:17+00:00"
+    },
+    {
+      "title": "AI-generated deepfakes a growing threat to female athletes",
+      "link": "https://www.cbc.ca/sports/olympics/summer/athletics/ai-generated-deepfakes-a-growing-threat-to-female-athletes-9.7446870?cmp=rss",
+      "source": "CBC News",
+      "category": "bc",
+      "summary": "When two girls began posting on Instagram as University of British Columbia (UBC) volleyball players this fall, something didn’t quite add up. The athletes were named Jordyn Hayes and Emma Ho, and with a closer look, it…",
+      "published": "2026-12-03T14:24:15+00:00"
+    },
+    {
+      "title": "AI-generated deepfakes a growing threat to female athletes",
+      "link": "https://www.cbc.ca/sports/olympics/summer/athletics/ai-generated-deepfakes-a-growing-threat-to-female-athletes-9.7446870?cmp=rss",
+      "source": "CBC Sports",
+      "category": "sports",
+      "summary": "When two girls began posting on Instagram as University of British Columbia (UBC) volleyball players this fall, something didn’t quite add up. The athletes were named Jordyn Hayes and Emma Ho, and with a closer look, it…",
+      "published": "2026-12-03T14:24:15+00:00"
     },
     {
       "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
@@ -163,28 +539,36 @@
       "published": "2026-12-03T14:19:30+00:00"
     },
     {
-      "title": "4 killed in Ukraine as Kyiv shopping mall takes a direct Russian hit",
-      "link": "https://globalnews.ca/news/12176990/russia-ukraine-kyiv-mall-strike/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "A third straight day of daytime Russian aerial attacks on Ukraine killed four people in a direct hit on a Kyiv shopping mall on Thursday, authorities said.",
-      "published": "2026-12-03T14:15:47+00:00"
+      "title": "B.C. backs Vancouver's bid to headquarter multinational defence bank for NATO members",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-defense-bank-bid-nato-9.7446511?cmp=rss",
+      "source": "CBC News",
+      "category": "bc",
+      "summary": "B.C. is backing Vancouver's bid to headquarter a Defence, Security and Resilience Bank, a new institution focused on financing defence projects among NATO members and allied nations.",
+      "published": "2026-12-03T14:08:04+00:00"
     },
     {
-      "title": "One man dead, another hurt after 2 shootings in Waterloo: police",
-      "link": "https://globalnews.ca/news/12176973/waterloo-shootings-december-2/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "Waterloo Regional Police said the shootings occurred Wednesday evening but did not specify when exactly they occurred.",
-      "published": "2026-12-03T13:56:34+00:00"
-    },
-    {
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
+      "title": "Vatican panel report says some child sex abuse victims have felt gaslighted by Catholic orders, dioceses",
+      "link": "https://www.cbc.ca/news/world/vatican-pontifical-commission-abuse-3rd-report-9.7446641?cmp=rss",
+      "source": "CBC News",
       "category": "world",
-      "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-      "published": "2026-12-03T13:56:25+00:00"
+      "summary": "The Vatican's child protection commission on Thursday sharply criticized the Catholic Church's efforts to help survivors of sexual abuse by clergy, saying in an internal review that victims often report feeling…",
+      "published": "2026-12-03T14:05:36+00:00"
+    },
+    {
+      "title": "6 world records, including 14-year-old mark, fall Thursday at short-course swim worlds",
+      "link": "https://www.cbc.ca/sports/olympics/summer/aquatics/swimming/world-records-canada-world-short-course-swimming-champs-recap-dec3-9.7446786?cmp=rss",
+      "source": "CBC Sports",
+      "category": "sports",
+      "summary": "Another day, another six world records set at the short-course swimming world championships on Thursday in Beijing, including the oldest one in the 25-metre history book that had stood for 14 years.",
+      "published": "2026-12-03T14:01:48+00:00"
+    },
+    {
+      "title": "The Edmonton Oilers are winning. Why are so many seats empty?",
+      "link": "https://www.cbc.ca/news/canada/edmonton/oilers-empty-seats-9.7445525?cmp=rss",
+      "source": "CBC News",
+      "category": "markets",
+      "summary": "The Edmonton Oilers burst out the gate to start the 2026-27 season and are sitting atop their division with several star players leading the league in points. Yet, reported attendance at Rogers Place is down.",
+      "published": "2026-12-03T13:58:51+00:00"
     },
     {
       "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
@@ -211,23 +595,7 @@
       "published": "2026-12-03T13:33:50+00:00"
     },
     {
-      "title": "Alberta’s fast-track self-referral medical test pay plan off to sluggish start",
-      "link": "https://globalnews.ca/news/12176960/alberta-self-referral-medical-test/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "Alberta clinics have had a sluggish start to putting a new health program that would give patients the freedom to pay up front for medical tests without a doctor's referral.",
-      "published": "2026-12-03T13:28:11+00:00"
-    },
-    {
-      "title": "Poilievre set to speak in Washington and meet with American lawmakers",
-      "link": "https://globalnews.ca/news/12176956/pierre-poilievre-washington-visit/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "Conservative Leader Pierre Poilievre is in Washington today, marking his first trip to the United States capital since the bilateral relationship was upended.",
-      "published": "2026-12-03T13:24:54+00:00"
-    },
-    {
-      "title": "Poilievre set to speak in Washington and meet with American lawmakers",
+      "title": "Poilievre avoids direct criticism of Carney in Washington address",
       "link": "https://globalnews.ca/news/12176956/pierre-poilievre-washington-visit/",
       "source": "Global News",
       "category": "politics",
@@ -235,7 +603,7 @@
       "published": "2026-12-03T13:24:54+00:00"
     },
     {
-      "title": "Carney’s major projects law Bill C-39 to face House of Commons vote",
+      "title": "Carney’s major projects law Bill C-39 clears House of Commons vote",
       "link": "https://globalnews.ca/news/12176957/carney-bill-c-39-vote/",
       "source": "Global News",
       "category": "politics",
@@ -251,6 +619,14 @@
       "published": "2026-12-03T13:15:43+00:00"
     },
     {
+      "title": "Poilievre talks carbon taxes, avoids criticizing Carney at conservative forum in D.C.",
+      "link": "https://www.cbc.ca/news/politics/poilievre-washington-dc-trip-9.7446663?cmp=rss",
+      "source": "CBC News",
+      "category": "politics",
+      "summary": "Conservative Leader Pierre Poilievre kept his commitment not to directly criticize Prime Minister Mark Carney on American soil during a fireside chat in Washington on Thursday.",
+      "published": "2026-12-03T13:06:59+00:00"
+    },
+    {
       "title": "Rising health care costs are not affecting states equally",
       "link": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
       "source": "STAT News",
@@ -259,20 +635,44 @@
       "published": "2026-12-03T13:05:02+00:00"
     },
     {
-      "title": "Cyber security and quantum warning - how worried should we be?",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "technology",
-      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-      "published": "2026-12-03T12:48:28+00:00"
+      "title": "Alberta government issues letter opposing Quebecor's potential takeover of Telus",
+      "link": "https://www.cbc.ca/news/canada/edmonton/quebecor-telus-merger-alberta-govnernment-9.7446655?cmp=rss",
+      "source": "CBC News",
+      "category": "canada",
+      "summary": "The province is taking a stand against Quebecor Inc.'s proposed takeover of Telus Corp., urging the federal government to consider the effect that such a merger could have on Alberta's economy, local jobs and…",
+      "published": "2026-12-03T13:03:57+00:00"
     },
     {
-      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
+      "title": "Alberta government issues letter opposing Quebecor's potential takeover of Telus",
+      "link": "https://www.cbc.ca/news/canada/edmonton/quebecor-telus-merger-alberta-govnernment-9.7446655?cmp=rss",
+      "source": "CBC News",
+      "category": "markets",
+      "summary": "The province is taking a stand against Quebecor Inc.'s proposed takeover of Telus Corp., urging the federal government to consider the effect that such a merger could have on Alberta's economy, local jobs and…",
+      "published": "2026-12-03T13:03:57+00:00"
+    },
+    {
+      "title": "Globe and Mail says some customer data was taken in a recent breach",
+      "link": "https://www.cbc.ca/news/business/globeandmail-hack-reader-9.7446604?cmp=rss",
+      "source": "CBC News",
+      "category": "markets",
+      "summary": "Personal contact information including phone numbers, email addresses and postal codes were accessed, but not credit card information and passwords.",
+      "published": "2026-12-03T12:59:54+00:00"
+    },
+    {
+      "title": "Is Russia deliberately targeting foreign embassies in Ukraine?",
+      "link": "https://www.cbc.ca/news/world/is-russia-deliberately-targeting-foreign-embassies-in-ukraine-9.7446468?cmp=rss",
+      "source": "CBC News",
       "category": "world",
-      "summary": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
-      "published": "2026-12-03T12:44:57+00:00"
+      "summary": "German Defence Minister Boris Pistorius condemned Russian President Vladimir Putin over a deadly drone strike on Thursday that hit just metres from the German embassy in Kyiv, saying what happened \"is dangerous, it is…",
+      "published": "2026-12-03T12:41:06+00:00"
+    },
+    {
+      "title": "Big-name players in Toronto North lineup as World Team Tennis returns to city",
+      "link": "https://www.cbc.ca/sports/tennis/world-team-tennis-toronto-9.7446593?cmp=rss",
+      "source": "CBC Sports",
+      "category": "sports",
+      "summary": "Toronto got a taste of World Team Tennis in the league's debut season back in 1974. New CEO Stephen Amritraj thinks the city will be a great fit for the WTT relaunch.",
+      "published": "2026-12-03T12:11:28+00:00"
     },
     {
       "title": "Where to spot Geminid meteor shower in the West",
@@ -291,12 +691,20 @@
       "published": "2026-12-03T11:55:00+00:00"
     },
     {
-      "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
-      "link": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "science",
-      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
-      "published": "2026-12-03T11:53:08+00:00"
+      "title": "Canadian Baseball Hall names Guardians' Cade Smith player of year after 41-save season",
+      "link": "https://www.cbc.ca/sports/baseball/mlb/cade-smith-tip-oneill-award-canadian-baseball-hall-of-fame-9.7446500?cmp=rss",
+      "source": "CBC Sports",
+      "category": "sports",
+      "summary": "Cleveland Guardians closer Cade Smith of Abbotsford, B.C., won the Canadian Baseball Hall of Fame's Tip O’Neill Award for the first time Thursday.",
+      "published": "2026-12-03T11:44:51+00:00"
+    },
+    {
+      "title": "Canadian Museum for Human Rights CEO Isha Khan resigns over polarizing Nakba exhibit",
+      "link": "https://www.cbc.ca/news/canada/manitoba/isha-khan-canadian-museum-for-human-rights-resigning-9.7446432?cmp=rss",
+      "source": "CBC News",
+      "category": "politics",
+      "summary": "Isha Khan has resigned as CEO of the Canadian Museum for Human Rights due to pushback over an exhibit on the displacement of Palestinians, saying in a letter to staff the \"working environment with the board is no longer…",
+      "published": "2026-12-03T11:34:02+00:00"
     },
     {
       "title": "STAT+: The fragility of ImmunityBio’s brain tumor survival data",
@@ -305,6 +713,14 @@
       "category": "medical",
       "summary": "Billionaire physician Patrick Soon-Shiong, the majority owner of ImmunityBio, has a theory on his company's cancer treatment. A closer look raises questions.",
       "published": "2026-12-03T11:30:00+00:00"
+    },
+    {
+      "title": "‘It’s devastating’: Hundreds face uncertainty as Niagara family business moves production to U.S.",
+      "link": "https://www.cbc.ca/news/canada/hamilton/stanpac-us-export-tariffs-smithville-9.7444894?cmp=rss",
+      "source": "CBC News",
+      "category": "canada",
+      "summary": "Facing $500,000 in U.S. tariffs a week, a family-run packaging company in Niagara’s West Lincoln, Ont., has begun disassembling its equipment as it prepares to move production lines to its Texas facility.",
+      "published": "2026-12-03T11:29:32+00:00"
     },
     {
       "title": "Meet the people working to save NI's coastline from climate change",
@@ -321,6 +737,14 @@
       "category": "travel",
       "summary": "AI visibility is becoming a boardroom metric for hotels, with no agreed way to measure it. Dusit's experience suggests the useful number isn't a city-wide ranking but how often a hotel shows up for the specific…",
       "published": "2026-12-03T11:20:21+00:00"
+    },
+    {
+      "title": "Murder charges laid against Calgary couple accused of storing woman's body parts in containers",
+      "link": "https://www.cbc.ca/news/canada/calgary/michael-helen-lee-rachel-victim-murder-skyview-ranch-9.7446344?cmp=rss",
+      "source": "CBC News",
+      "category": "canada",
+      "summary": "Murder charges have been laid against a Calgary couple accused of storing body parts of a dismembered woman in their northeast home where they lived with their children.",
+      "published": "2026-12-03T11:11:26+00:00"
     },
     {
       "title": "More Canadian founders are building at home. The next question is where they sell",
@@ -355,6 +779,14 @@
       "published": "2026-12-03T10:41:17+00:00"
     },
     {
+      "title": "She won, then lost, then won again. Court rules Vachon riding goes to PLQ's Affine Lwalalika",
+      "link": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287?cmp=rss",
+      "source": "CBC News",
+      "category": "politics",
+      "summary": "The Quebec Liberals' Affine Lwalalika is the rightful winner of the Vachon riding, a panel of Quebec court judges ruled Thursday.",
+      "published": "2026-12-03T10:16:53+00:00"
+    },
+    {
       "title": "Record-breaking El Niño pushes global temperatures to new heights",
       "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -379,11 +811,11 @@
       "published": "2026-12-03T09:48:56+00:00"
     },
     {
-      "title": "Carney says Canada won't meet climate targets",
+      "title": "Canada won't meet 2030 climate targets, will lean on yearly indicators instead, Carney says",
       "link": "https://www.cbc.ca/news/politics/carney-canada-climate-targets-9.7446239?cmp=rss",
       "source": "CBC News",
       "category": "politics",
-      "summary": "Prime Minister Mark Carney says Canada won't meet its climate targets set out under the government of Justin Trudeau.",
+      "summary": "Prime Minister Mark Carney says Canada won't meet the 2030 emissions targets submitted under the UN climate agreement five years ago, and is instead turning to new performance indicators to track its progress toward…",
       "published": "2026-12-03T09:41:42+00:00"
     },
     {
@@ -427,6 +859,14 @@
       "published": "2026-12-03T09:30:00+00:00"
     },
     {
+      "title": "Final report from Innu child protection inquiry to be released Friday",
+      "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/innu-inquiry-final-report-release-9.7444910?cmp=rss",
+      "source": "CBC News",
+      "category": "canada",
+      "summary": "It's been nearly a decade after a public inquiry into the treatment of Innu children in the Newfoundland and Labrador child protection system was promised. The final report and recommendations are set to be released on…",
+      "published": "2026-12-03T09:28:19+00:00"
+    },
+    {
       "title": "Nepal confirms thousands more deaths from August floods",
       "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -435,10 +875,18 @@
       "published": "2026-12-03T09:28:18+00:00"
     },
     {
-      "title": "Nvidia computer chips smuggled into China, CEO Jensen Huang admits at U.S. Senate hearing",
+      "title": "Nvidia CEO Jensen Huang was grilled by U.S. senators for 3 hours. Here's what we learned",
       "link": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733?cmp=rss",
       "source": "CBC News",
       "category": "world",
+      "summary": "",
+      "published": "2026-12-03T09:00:30+00:00"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang was grilled by U.S. senators for 3 hours. Here's what we learned",
+      "link": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733?cmp=rss",
+      "source": "CBC News",
+      "category": "markets",
       "summary": "",
       "published": "2026-12-03T09:00:30+00:00"
     },
@@ -459,19 +907,11 @@
       "published": "2026-12-03T09:00:00+00:00"
     },
     {
-      "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
-      "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "world",
-      "summary": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
-      "published": "2026-12-03T08:10:06+00:00"
-    },
-    {
       "title": "Rankin Inlet declares state of emergency amid almost week-long rolling blackouts",
       "link": "https://www.cbc.ca/news/canada/north/rankin-inlet-state-of-emergency-9.7446114?cmp=rss",
       "source": "CBC News",
       "category": "canada",
-      "summary": "The government of Nunavut is declaring a state of emergency in Rankin Inlet as the community grapples with a series of power outages leaving residents without heat or water for hours at a time.",
+      "summary": "The government of Nunavut has declared a state of emergency in Rankin Inlet as the community grapples with a series of power outages leaving residents without heat or water for hours at a time.",
       "published": "2026-12-03T08:06:41+00:00"
     },
     {
@@ -481,14 +921,6 @@
       "category": "bc",
       "summary": "More than 90 per cent of respondents in a Transport Canada survey said headlight glare is a \"major concern\" they encounter at least once a week.",
       "published": "2026-12-03T08:00:00+00:00"
-    },
-    {
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "world",
-      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-      "published": "2026-12-03T07:16:28+00:00"
     },
     {
       "title": "How a roadside convenience store drew one of B.C.’s biggest foreign worker fines",
@@ -507,6 +939,22 @@
       "published": "2026-12-03T06:05:09+00:00"
     },
     {
+      "title": "Fake student records, real cash: Loan abuse suspected at 2 shuttered B.C. private colleges",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/private-colleges-bc-violations-9.7376051?cmp=rss",
+      "source": "CBC News",
+      "category": "canada",
+      "summary": "Inspections at two now-shuttered private B.C. colleges raised alarms that some schools and students could be fraudulently tapping into B.C.'s student loan program. One of those schools was suspected of faking coursework…",
+      "published": "2026-12-03T06:00:00+00:00"
+    },
+    {
+      "title": "19-year-old fined after off-leash dog attacks woman, dog in Lake Louise",
+      "link": "https://www.cbc.ca/news/canada/calgary/lake-louise-off-leash-dog-attack-parks-canada-9.7389511?cmp=rss",
+      "source": "CBC News",
+      "category": "canada",
+      "summary": "A rare off-leash dog attack in Lake Louise, Alta., left a woman with facial injuries, a concussion and emotional wounds, court heard Wednesday.",
+      "published": "2026-12-03T06:00:00+00:00"
+    },
+    {
       "title": "Food prices could increase in 2027 but more moderately, researchers predict",
       "link": "https://www.cbc.ca/news/business/food-prices-2027-outlook-report-9.7445732?cmp=rss",
       "source": "CBC News",
@@ -515,7 +963,7 @@
       "published": "2026-12-03T06:00:00+00:00"
     },
     {
-      "title": "Regulators sounded alarm over possible student loan fraud at 2 shuttered colleges in B.C.",
+      "title": "Fake student records, real cash: Loan abuse suspected at 2 shuttered B.C. private colleges",
       "link": "https://www.cbc.ca/news/canada/british-columbia/private-colleges-bc-violations-9.7376051?cmp=rss",
       "source": "CBC News",
       "category": "bc",
@@ -739,6 +1187,46 @@
       "published": "2026-12-03T00:08:05+00:00"
     },
     {
+      "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+      "link": "https://www.nature.com/articles/s41586-026-11476-6",
+      "source": "Nature News",
+      "category": "science",
+      "summary": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+      "published": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "title": "A drug to help keep common breast tumours at bay",
+      "link": "https://www.nature.com/articles/d41586-026-03902-6",
+      "source": "Nature News",
+      "category": "science",
+      "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03902-6The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.",
+      "published": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "title": "Photochemical isomerization of alkyl pyridines",
+      "link": "https://www.nature.com/articles/s41586-026-11500-9",
+      "source": "Nature News",
+      "category": "science",
+      "summary": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11500-9Photochemical isomerization of alkyl pyridines",
+      "published": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+      "link": "https://www.nature.com/articles/d41586-026-03876-5",
+      "source": "Nature News",
+      "category": "science",
+      "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03876-5The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.",
+      "published": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "title": "Jon Clardy obituary: virtuosic detective of natural molecules",
+      "link": "https://www.nature.com/articles/d41586-026-03893-4",
+      "source": "Nature News",
+      "category": "science",
+      "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology.",
+      "published": "2026-12-03T00:00:00+00:00"
+    },
+    {
       "title": "Meet the moth with a magnificent moustache — November’s best science images",
       "link": "https://www.nature.com/articles/d41586-026-03794-6",
       "source": "Nature News",
@@ -747,12 +1235,20 @@
       "published": "2026-12-03T00:00:00+00:00"
     },
     {
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "world",
-      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-      "published": "2026-12-02T23:41:16+00:00"
+      "title": "NIH plans sweeping preprint mandate that could transform academic publishing",
+      "link": "https://www.nature.com/articles/d41586-026-03969-1",
+      "source": "Nature News",
+      "category": "science",
+      "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03969-1US biomedical funder wants scientists to share manuscripts online as soon as they submit them to journals.",
+      "published": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "title": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
+      "link": "https://www.nature.com/articles/d41586-026-03971-7",
+      "source": "Nature News",
+      "category": "science",
+      "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03971-7Researchers have spent decades preparing for quantum threats. Now governments and tech firms are urging the migration to post-quantum…",
+      "published": "2026-12-03T00:00:00+00:00"
     },
     {
       "title": "Broadway bike lanes: Vancouver council votes to advance work on 100 km of active transportation routes",
@@ -769,14 +1265,6 @@
       "category": "science",
       "summary": "As footage of the flooding in southern California spread online, misleading videos have also been shared.",
       "published": "2026-12-02T23:24:12+00:00"
-    },
-    {
-      "title": "CDC director says agency will release plan to regain U.S. measles elimination status",
-      "link": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss",
-      "source": "STAT News",
-      "category": "medical",
-      "summary": "The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States.",
-      "published": "2026-12-02T22:59:42+00:00"
     },
     {
       "title": "100 Mile House ER closed for 41st time this year: ‘We need help’",
@@ -827,7 +1315,7 @@
       "published": "2026-12-02T21:30:36+00:00"
     },
     {
-      "title": "MGM CEO Bill Hornbuckle: U.S. Policy Is Driving Away Visitors",
+      "title": "MGM CEO Bill Hornbuckle: U.S. Policy and Rhetoric Are Driving Away Visitors",
       "link": "https://skift.com/2026/12/02/mgm-ceo-bill-hornbuckle-u-s-policy-is-driving-away-visitors/",
       "source": "Skift",
       "category": "travel",
@@ -875,22 +1363,6 @@
       "published": "2026-12-02T20:27:07+00:00"
     },
     {
-      "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
-      "link": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
-      "source": "STAT News",
-      "category": "medical",
-      "summary": "In this edition of STAT's RSNA in 30 Seconds newsletter: FDA's approach to generative AI, legal liability, and the latest on whole body MRIs.",
-      "published": "2026-12-02T20:23:44+00:00"
-    },
-    {
-      "title": "Army reservist charged in crypto exec abduction, stolen ammo case now accused of fraud",
-      "link": "https://www.cbc.ca/news/canada/toronto/toronto-reservist-caf-charged-crypto-9.7445878?cmp=rss",
-      "source": "CBC News",
-      "category": "canada",
-      "summary": "A Toronto reservist facing charges in a case tied to allegedly stolen military ammunition and the abduction of a cryptocurrency executive has now been accused by military investigators of fraud and credit card theft.",
-      "published": "2026-12-02T19:49:20+00:00"
-    },
-    {
       "title": "Low vitamin D levels may be costing you sleep every night",
       "link": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
       "source": "Science Daily",
@@ -903,14 +1375,6 @@
       "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-kelly-giroux-sexual-assault-cases-decades-old-9.7445518?cmp=rss",
       "source": "CBC News",
       "category": "world",
-      "summary": "A man who was sentenced in Prince Edward Island for defrauding several residents out of more than $60,000 has been named as a suspect in two sexual assault cold cases in the United States.",
-      "published": "2026-12-02T19:35:38+00:00"
-    },
-    {
-      "title": "Suspect in decades-old U.S. sexual assault cases previously sentenced in P.E.I. for fraud",
-      "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-kelly-giroux-sexual-assault-cases-decades-old-9.7445518?cmp=rss",
-      "source": "CBC News",
-      "category": "canada",
       "summary": "A man who was sentenced in Prince Edward Island for defrauding several residents out of more than $60,000 has been named as a suspect in two sexual assault cold cases in the United States.",
       "published": "2026-12-02T19:35:38+00:00"
     },
@@ -939,28 +1403,12 @@
       "published": "2026-12-02T19:10:04+00:00"
     },
     {
-      "title": "Ottawa should be ‘concerned’ about Ontario’s financial future: federal watchdog",
-      "link": "https://globalnews.ca/news/12175699/ontario-finances-pbo/",
-      "source": "Global News",
-      "category": "politics",
-      "summary": "\"I'm always worried about debt,\" Premier Doug Ford told Global News on Wednesday before acknowledging that \"we need to get our fiscal house in order.\"",
-      "published": "2026-12-02T19:09:41+00:00"
-    },
-    {
       "title": "Waabi’s autonomous trucks are now delivering cement for data centres in Texas",
       "link": "https://betakit.com/waabis-autonomous-trucks-are-now-delivering-cement-for-data-centres-in-texas/",
       "source": "BetaKit",
       "category": "technology",
       "summary": "The Toronto-based autonomous truck company has signed a partnership with Denver AI infrastructure company Crusoe. The post Waabi’s autonomous trucks are now delivering cement for data centres in Texas first appeared on…",
       "published": "2026-12-02T19:03:57+00:00"
-    },
-    {
-      "title": "Onslaught of petitions 'severely strained' Elections Alberta resources in lead-up to referendum: report",
-      "link": "https://www.cbc.ca/news/canada/calgary/annual-report-elections-alberta-9.7445658?cmp=rss",
-      "source": "CBC News",
-      "category": "canada",
-      "summary": "Between legislative changes and collecting signatures, the extra work Elections Alberta did last year \"negatively impacted preparations\" for other events, the report says.",
-      "published": "2026-12-02T18:58:49+00:00"
     },
     {
       "title": "B.C. seeking new chief forester as province pushes to boost logging, keep mills running",
@@ -1001,14 +1449,6 @@
       "category": "world",
       "summary": "Andrew Chang breaks down the math that keeps data safe and why a recent breakthrough has sparked fears that AI could crack even the newest digital defences. Images provided by The Canadian Press, Reuters, Adobe Stock…",
       "published": "2026-12-02T18:12:50+00:00"
-    },
-    {
-      "title": "Liberal MPs expected to back C-39, PM says amid reports of discontent",
-      "link": "https://globalnews.ca/news/12175595/bill-c39-liberal-mps-discontent/",
-      "source": "Global News",
-      "category": "politics",
-      "summary": "Both Government House leader Steven MacKinnon and chief government whip Mark Gerretsen say no one has been threatened with removal from caucus if they vote against the bill.",
-      "published": "2026-12-02T18:11:22+00:00"
     },
     {
       "title": "Rainfall warning issued for western Vancouver Island as another system approaches B.C.",
@@ -1067,30 +1507,6 @@
       "published": "2026-12-02T17:43:24+00:00"
     },
     {
-      "title": "S&P/TSX composite up more than 300 points, U.S. stock markets mixed",
-      "link": "https://www.moneysense.ca/news/canada-stock-index-tsx-us-market-dec-2-2026/",
-      "source": "MoneySense",
-      "category": "markets",
-      "summary": "Canada's main stock index is up over 300 points with gains in the energy and financial sectors while U.S. markets are mixed. Find out more. The post S&P/TSX composite up more than 300 points, U.S. stock markets mixed…",
-      "published": "2026-12-02T17:41:11+00:00"
-    },
-    {
-      "title": "Who's the Canadian athlete of the year?",
-      "link": "https://www.cbc.ca/sports/olympics/summer/aquatics/swimming/the-buzzer-newsletter-northern-star-award-9.7445619?cmp=rss",
-      "source": "CBC Sports",
-      "category": "sports",
-      "summary": "CBC Sports' daily newsletter presents three top contenders and some honourable mentions for the 2026 Northern Star Award.",
-      "published": "2026-12-02T17:37:28+00:00"
-    },
-    {
-      "title": "Comox residents sue regional district, contractor for sewage spill",
-      "link": "https://www.cbc.ca/news/canada/british-columbia/comox-sewage-spill-lawsuit-9.7445261?cmp=rss",
-      "source": "CBC News",
-      "category": "bc",
-      "summary": "A group of residents who live near a pump station that leaked thousands of litres of raw sewage into the harbour in Comox, B.C., are suing their local regional district and the contractors in charge of rebuilding the…",
-      "published": "2026-12-02T17:32:18+00:00"
-    },
-    {
       "title": "This was the warmest November on record. December and January could be the same",
       "link": "https://www.cbc.ca/news/climate/warmest-november-ever-9.7445375?cmp=rss",
       "source": "CBC News",
@@ -1115,14 +1531,6 @@
       "published": "2026-12-02T17:08:51+00:00"
     },
     {
-      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "world",
-      "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
-      "published": "2026-12-02T16:57:18+00:00"
-    },
-    {
       "title": "Pizza Pizza notifies customers of breach possibly affecting checkout info",
       "link": "https://www.moneysense.ca/news/pizza-pizza-data-breach/",
       "source": "MoneySense",
@@ -1137,22 +1545,6 @@
       "category": "markets",
       "summary": "Bitcoin has fallen more than 30% since September. Here's how U.S. interest rates, a major Binance hack, and the U.S. midterm elections are affecting crypto prices. The post Bitcoin is falling—here’s why appeared first…",
       "published": "2026-12-02T16:48:02+00:00"
-    },
-    {
-      "title": "Swimming spots 'not meeting minimum standards'",
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r29l337o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "science",
-      "summary": "Swimming spots 'not meeting minimum standards', figures show",
-      "published": "2026-12-02T16:38:35+00:00"
-    },
-    {
-      "title": "Federal government to end Own The Podium funding next year",
-      "link": "https://www.cbc.ca/sports/olympics/federal-government-own-the-podium-funding-9.7445434?cmp=rss",
-      "source": "CBC News",
-      "category": "canada",
-      "summary": "The program widely credited with Canada’s record-setting performance at the Vancouver 2010 Olympics and Paralympics is winding down. Own The Podium will stop receiving federal-government funding beginning next year,…",
-      "published": "2026-12-02T16:31:34+00:00"
     },
     {
       "title": "Federal government to end Own The Podium funding next year",
@@ -1187,14 +1579,6 @@
       "published": "2026-12-02T16:12:07+00:00"
     },
     {
-      "title": "Haida Nation aunty from B.C. wins Season 9 of MasterChef Canada",
-      "link": "https://www.cbc.ca/news/indigenous/geraldine-russ-haida-masterchef-canada-9-9.7427286?cmp=rss",
-      "source": "CBC News",
-      "category": "bc",
-      "summary": "A mom of 13 who brought 'big aunty energy' from the Haida Nation in B.C. to a reality TV cooking competition is the winner of $100,000 and the title of MasterChef Canada's Season 9 top home cook.",
-      "published": "2026-12-02T15:28:26+00:00"
-    },
-    {
       "title": "Minister backs bill restricting sports betting ads with personal story of 'irreversible loss'",
       "link": "https://www.cbc.ca/news/politics/patty-hajdu-sports-betting-suicide-9.7445227?cmp=rss",
       "source": "CBC News",
@@ -1217,14 +1601,6 @@
       "category": "sports",
       "summary": "A federal cabinet minister on Tuesday evening connected a bill proposing restrictions on sports betting advertising to a family tragedy.",
       "published": "2026-12-02T15:19:17+00:00"
-    },
-    {
-      "title": "Fans, players alike laud Anthony Calvillo's hiring as Winnipeg Blue Bombers head coach",
-      "link": "https://www.cbc.ca/news/canada/manitoba/anthony-calvillo-coach-blue-bombers-9.7444514?cmp=rss",
-      "source": "CBC Sports",
-      "category": "sports",
-      "summary": "News of Anthony Calvillo's hiring as the Winnipeg Blue Bombers' new head coach was met by many on social media with the same word — \"love\" — typically followed by an exclamation point, or many of them.",
-      "published": "2026-12-02T15:16:09+00:00"
     },
     {
       "title": "Inside the Guest Experience Strategy Behind MSC World Asia",
@@ -1267,14 +1643,6 @@
       "published": "2026-12-02T14:30:00+00:00"
     },
     {
-      "title": "Family pleads for help solving 2023 killings of Richmond father and son",
-      "link": "https://www.cbc.ca/news/canada/british-columbia/family-pleads-for-help-2023-killings-of-richmond-father-and-son-9.7445133?cmp=rss",
-      "source": "CBC News",
-      "category": "bc",
-      "summary": "Homicide investigators and the grieving family of Derek Chen, 46, and his 13-year-old son are urging anyone with information to come forward, three years after the pair were found dead.",
-      "published": "2026-12-02T14:07:00+00:00"
-    },
-    {
       "title": "How Dr. Isha Moza tackles the unpredictable and complex day-to-day life as a dentist",
       "link": "https://www.healthing.ca/workforce/how-dr-isha-moza-tackles-the-unpredictable-and-complex-day-to-day-life-as-a-dentist",
       "source": "Healthing.ca",
@@ -1283,20 +1651,12 @@
       "published": "2026-12-02T14:00:10+00:00"
     },
     {
-      "title": "Airbnb Expands ResortPass Deal to 100+ Markets, No Stay Needed: Exclusive",
-      "link": "https://skift.com/2026/12/02/airbnb-expands-resortpass-deal-to-100-markets-no-stay-needed-exclusive/",
-      "source": "Skift",
-      "category": "travel",
-      "summary": "ResortPass gets a much bigger audience, and its data say Airbnb guests want spas, as well as pools. For Airbnb, resort day passes are one more thing it can sell to people who never book a stay.",
-      "published": "2026-12-02T14:00:00+00:00"
-    },
-    {
-      "title": "Montreal police confirm alleged attack threat at Concordia University was unfounded",
-      "link": "https://www.cbc.ca/news/canada/montreal/concordia-university-mass-shooting-plot-9.7445142?cmp=rss",
-      "source": "CBC News",
-      "category": "canada",
-      "summary": "Montreal police are now confirming that a threat to carry out a shooting at Concordia University was unfounded.",
-      "published": "2026-12-02T13:29:41+00:00"
+      "title": "How to throw a Hockey Night in Canada party like a PWHL star",
+      "link": "https://www.cbc.ca/life/culture/watch-party-hockey-night-in-canada-hnic-pwhl-9.7444479?cmp=rss",
+      "source": "CBC Sports",
+      "category": "sports",
+      "summary": "Pro hockey players and off-ice besties Emma Maltais and Maggie Connors on what to serve, what to play before puck drop and who has dibs on the remote.",
+      "published": "2026-12-02T13:21:08+00:00"
     },
     {
       "title": "Universal Credit back online six days after cyber attack hit DWP",
@@ -1315,44 +1675,12 @@
       "published": "2026-12-02T13:00:00+00:00"
     },
     {
-      "title": "Power restored, again, in Rankin Inlet with no need for rotating blackouts, says Qulliq Energy",
-      "link": "https://www.cbc.ca/news/canada/north/power-restored-again-in-rankin-inlet-with-no-need-for-rotating-blackouts-says-qulliq-energy-9.7445109?cmp=rss",
-      "source": "CBC News",
-      "category": "canada",
-      "summary": "Power is back online across Rankin Inlet, Nunavut, after a community-wide outage that lasted for several hours on Wednesday.",
-      "published": "2026-12-02T12:56:25+00:00"
-    },
-    {
-      "title": "Conservatives say tax code is an 'impossible system,' push for major reform",
-      "link": "https://www.cbc.ca/news/politics/conservatives-tax-code-9.7445047?cmp=rss",
-      "source": "CBC News",
-      "category": "politics",
-      "summary": "The federal Conservatives are pushing the Liberal government to overhaul what they call Canada's \"overly complex\" Income Tax Act.",
-      "published": "2026-12-02T12:55:16+00:00"
-    },
-    {
       "title": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank",
       "link": "https://www.cbc.ca/news/world/pope-leo-west-bank-violence-9.7444944?cmp=rss",
       "source": "CBC News",
       "category": "world",
       "summary": "Pope Leo condemned what he described as \"racist\" and \"anti-Christian\" attacks by Israeli settlers on Christian churches recently in the occupied West Bank, speaking at his general audience on Wednesday.",
       "published": "2026-12-02T12:53:24+00:00"
-    },
-    {
-      "title": "Christmas tree farmers adapt to extreme weather to keep trees green",
-      "link": "https://globalnews.ca/news/12175114/christmas-tree-farmers-adaptation/",
-      "source": "Global News",
-      "category": "bc",
-      "summary": "For owner Derek Elliott, this one month is a culmination of more than a decade of sunshine, rain and snow over his crop, and planning against harsh weather.",
-      "published": "2026-12-02T12:50:15+00:00"
-    },
-    {
-      "title": "Shell’s Quest carbon capture project is triggering earthquakes in central Alberta, study finds",
-      "link": "https://www.cbc.ca/news/canada/edmonton/edmonton-shell-quest-9.7444943?cmp=rss",
-      "source": "CBC News",
-      "category": "canada",
-      "summary": "A major carbon capture and storage facility northeast of Edmonton is triggering earthquakes across central Alberta, new research suggests.",
-      "published": "2026-12-02T12:31:18+00:00"
     },
     {
       "title": "Cyberattack that hit government networks is now contained: defence minister",
@@ -1379,28 +1707,12 @@
       "published": "2026-12-02T12:00:00+00:00"
     },
     {
-      "title": "Raptors coach Darko Rajakovic fined $25K US for criticizing officiating",
-      "link": "https://www.cbc.ca/sports/basketball/nba/nba-toronto-raptors-darko-rajakovic-officials-9.7444903?cmp=rss",
-      "source": "CBC Sports",
-      "category": "sports",
-      "summary": "Toronto Raptors head coach Darko Rajakovic blasted the officiating after Tuesday’s 119-114 loss to the Houston Rockets, saying his team didn’t get a fair whistle.",
-      "published": "2026-12-02T11:38:34+00:00"
-    },
-    {
       "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
       "link": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
       "category": "science",
       "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
       "published": "2026-12-02T11:31:35+00:00"
-    },
-    {
-      "title": "Would a Brantford byelection loss put Poilievre’s political future at stake?",
-      "link": "https://globalnews.ca/news/12173883/brantford-byelection-poilievre-leadership/",
-      "source": "Global News",
-      "category": "politics",
-      "summary": "A source close to Poilievre acknowledged that upwards of 25 Conservative seats in Ontario could be at risk with the party languishing in the polls.",
-      "published": "2026-12-02T11:00:45+00:00"
     },
     {
       "title": "How social networking helped humans survive the last ice age",
@@ -1425,22 +1737,6 @@
       "category": "technology",
       "summary": "Leaders Fund estimates fewer Canadians chose to build companies in Europe, but US share stayed steady. The post “Step in the right direction”: More tech founders stayed in Canada to build in 2025, report finds first…",
       "published": "2026-12-02T11:00:00+00:00"
-    },
-    {
-      "title": "Women's wheelchair rugby players want to give 'stronger image of disabled sports' at 1st worlds",
-      "link": "https://www.cbc.ca/sports/paralympics/women-s-world-rugby-championship-9.7444750?cmp=rss",
-      "source": "CBC Sports",
-      "category": "sports",
-      "summary": "It was while watching the Paralympic Games in Paris two years ago that Mathilde Cazorla decided to take up disabled sport. Now she is in the France team playing in the inaugural women's wheelchair rugby world…",
-      "published": "2026-12-02T10:32:53+00:00"
-    },
-    {
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "world",
-      "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
-      "published": "2026-12-02T10:18:44+00:00"
     },
     {
       "title": "MLB locks out players: Here’s what you need to know about baseball’s latest fight",
@@ -1539,27 +1835,11 @@
       "published": "2026-12-02T04:00:00+00:00"
     },
     {
-      "title": "When it comes to keeping kids active, Canada gets a D+, new global report card finds",
-      "link": "https://www.cbc.ca/news/health/canada-youth-physical-activity-report-card-9.7444002?cmp=rss",
-      "source": "CBC News",
-      "category": "world",
-      "summary": "Canada is not getting a passing grade for its efforts in getting kids and youth engaged in physical activity and play, according to a new global report card — and experts say it’s due to a combination of factors,…",
-      "published": "2026-12-02T04:00:00+00:00"
-    },
-    {
       "title": "Poilievre's Conservatives face an uphill battle in crucial Brantford byelection",
       "link": "https://www.cbc.ca/news/politics/poilievre-conservative-party-brantford-byelection-9.7443895?cmp=rss",
       "source": "CBC News",
       "category": "politics",
       "summary": "Conservative Leader Pierre Poilievre has given up many of his weekends this fall to campaign in the southwestern Ontario riding of Brantford-Brant South ahead of a critical federal byelection on Monday that could decide…",
-      "published": "2026-12-02T04:00:00+00:00"
-    },
-    {
-      "title": "The U.S. has a plan to fast-track big projects. Here's how it compares with Canada's",
-      "link": "https://www.cbc.ca/news/world/trump-congress-project-approvals-us-canada-9.7442463?cmp=rss",
-      "source": "CBC News",
-      "category": "politics",
-      "summary": "A bill getting bipartisan support in the U.S. Congress aims to streamline approvals for major energy infrastructure projects. It has parallels with Canada's Bill C-39, the Carney government's new legislation meant to…",
       "published": "2026-12-02T04:00:00+00:00"
     },
     {
@@ -1593,46 +1873,6 @@
       "category": "sports",
       "summary": "Thanks to expansion, the PWHL is bigger than ever and covering more of North America. With a star-studded rookie class, it feels like there's more star power, too. Here are five storylines to watch as the PWHL begins…",
       "published": "2026-12-02T04:00:00+00:00"
-    },
-    {
-      "title": "Summerland wildfire victims receive Christmas decorations through community drive",
-      "link": "https://globalnews.ca/news/12174524/summerland-wildfire-victims-receive-christmas-decorations-community-drive/",
-      "source": "Global News",
-      "category": "bc",
-      "summary": "Angela lost her home inside it when the Bald Range wildfire tore through Faulder in August. That included the Christmas decorations her family had collected over the years",
-      "published": "2026-12-02T02:06:53+00:00"
-    },
-    {
-      "title": "Crown argues B.C. man on trial for murder planned, carried out dad’s death",
-      "link": "https://globalnews.ca/news/12174328/jackson-doyle-murder-trial-day-1/",
-      "source": "Global News",
-      "category": "bc",
-      "summary": "The first-degree murder trial for Jackson Doyle got underway Tuesday with the Crown sharing how it'll prove he killed his father, Henry Doyle, 58, on the Sunshine Coast in 2023.",
-      "published": "2026-12-02T01:58:57+00:00"
-    },
-    {
-      "title": "England's waste mountains are growing. Why are they so hard to stop?",
-      "link": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "science",
-      "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
-      "published": "2026-12-02T01:19:35+00:00"
-    },
-    {
-      "title": "Could hackers take control of your car?",
-      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "technology",
-      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-      "published": "2026-12-02T00:49:42+00:00"
-    },
-    {
-      "title": "Financial advisor or AI? Why human judgment still matters",
-      "link": "https://www.moneysense.ca/save/financial-advisor-vs-ai/",
-      "source": "MoneySense",
-      "category": "markets",
-      "summary": "How can financial advisors add value in an age of AI? We look at why human judgment and personalized financial advice still matter. The post Financial advisor or AI? Why human judgment still matters appeared first on…",
-      "published": "2026-12-02T00:28:01+00:00"
     },
     {
       "title": "Cracked: researchers solve the paradox of eggshells’ strength",
@@ -1691,92 +1931,12 @@
       "published": "2026-12-02T00:00:00+00:00"
     },
     {
-      "title": "Corrections to the scientific record need to be meaningful and timely, but not rushed",
-      "link": "https://www.nature.com/articles/d41586-026-03892-5",
-      "source": "Nature News",
-      "category": "science",
-      "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03892-5A high-level committee says journals take too long to correct the scientific record. Improvements will need the involvement of funders and…",
-      "published": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "title": "The hack that super-tough tardigrades use to survive total dehydration",
-      "link": "https://www.nature.com/articles/d41586-026-03916-0",
-      "source": "Nature News",
-      "category": "science",
-      "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03916-0Wee ‘water bears’ bounce back after years of desiccation by turning cells’ interiors into what might be a glass-like state.",
-      "published": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "title": "Microbes remain stable in a changing Arctic",
-      "link": "https://www.nature.com/articles/d41586-026-03685-w",
-      "source": "Nature News",
-      "category": "science",
-      "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03685-wPermafrost is melting, but microbial communities in thawed soils are remaining stable as temperatures rise, with consequences for greenhouse-gas…",
-      "published": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "title": "A molecular ‘Archimedes screw’ that facilitates the flow of electrons",
-      "link": "https://www.nature.com/articles/d41586-026-03433-0",
-      "source": "Nature News",
-      "category": "science",
-      "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03433-0Rotation of a machine known as an Archimedes screw can cause fluid to flow; conversely, a fluid stream can induce its rotation. When an electric…",
-      "published": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "title": "Pangenome filtering and Asgard contributions to eukaryotes",
-      "link": "https://www.nature.com/articles/s41586-026-11261-5",
-      "source": "Nature News",
-      "category": "science",
-      "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11261-5Pangenome filtering and Asgard contributions to eukaryotes",
-      "published": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "title": "How eggshells both resist and enable fractures",
-      "link": "https://www.nature.com/articles/d41586-026-03612-z",
-      "source": "Nature News",
-      "category": "science",
-      "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03612-zA biomechanical analysis of eggshells reveals how they have the strength and weakness needed to ensure that they crack only when a chick is ready…",
-      "published": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "title": "How the brain makes sense of nerve signals from the gut",
-      "link": "https://www.nature.com/articles/d41586-026-03615-w",
-      "source": "Nature News",
-      "category": "science",
-      "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03615-wTraining mice to report nerve stimulation shows that a brain region both represents the inputs and shapes judgements about whether they occurred.",
-      "published": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "title": "Vancouver man sentenced to 6 months in jail for assaults on 3 strangers",
-      "link": "https://globalnews.ca/news/12174432/vancouver-man-sentenced-6-months-jail-assaults-3-strangers/",
-      "source": "Global News",
-      "category": "bc",
-      "summary": "A Vancouver man who pleaded guilty to three counts of assault involving strangers has been sentenced to six months in jail and 18 months of probation.",
-      "published": "2026-12-01T23:09:52+00:00"
-    },
-    {
-      "title": "100 km of proposed bike lanes target Broadway, South Vancouver",
-      "link": "https://globalnews.ca/news/12174401/100-km-proposed-bike-lanes-broadway-south-vancouver/",
-      "source": "Global News",
-      "category": "bc",
-      "summary": "A motion from OneCity councillor Lucy Maloney to expedite bike infrastructure is being tabled Dec. 2. HUB Cycling’s Jeff Leigh calls the move “very necessary.”",
-      "published": "2026-12-01T22:34:28+00:00"
-    },
-    {
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
       "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
       "source": "Science Daily",
       "category": "science",
       "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed…",
       "published": "2026-12-01T22:25:23+00:00"
-    },
-    {
-      "title": "Canada hit by suspected AI-enabled cyberattack: What to do now",
-      "link": "https://www.moneysense.ca/news/suspected-ai-cyberattack-canada-government/",
-      "source": "MoneySense",
-      "category": "markets",
-      "summary": "A suspected AI-enabled cyberattack hit Canada's federal networks and the feds confirmed data was compromised. Here's what you should know. The post Canada hit by suspected AI-enabled cyberattack: What to do now appeared…",
-      "published": "2026-12-01T21:43:05+00:00"
     },
     {
       "title": "This senator wants to decriminalize HIV non-disclosure. He says the law hasn't kept up with science",
@@ -1803,28 +1963,12 @@
       "published": "2026-12-01T20:30:00+00:00"
     },
     {
-      "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
-      "link": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "science",
-      "summary": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours.",
-      "published": "2026-12-01T20:00:58+00:00"
-    },
-    {
       "title": "Shopify records 24 percent increase in Black Friday Cyber Monday sales, thanks in part to AI",
       "link": "https://betakit.com/shopify-records-24-percent-increase-in-black-friday-cyber-monday-sales-thanks-in-part-to-ai/",
       "source": "BetaKit",
       "category": "technology",
       "summary": "E-commerce platform recorded more than $18 billion in sales over the weekend. The post Shopify records 24 percent increase in Black Friday Cyber Monday sales, thanks in part to AI first appeared on BetaKit.",
       "published": "2026-12-01T19:57:21+00:00"
-    },
-    {
-      "title": "Former Speaker Rota reflects on resignation, adapting to pandemic Parliament at portrait unveiling",
-      "link": "https://www.cbc.ca/news/politics/anthony-rota-portrait-reflections-9.7444209?cmp=rss",
-      "source": "CBC News",
-      "category": "politics",
-      "summary": "Anthony Rota faced unprecedented challenges during his tenure as Speaker of the House of Commons and it was those moments he reflected on during his portrait unveiling in Ottawa on Tuesday.",
-      "published": "2026-12-01T19:56:45+00:00"
     },
     {
       "title": "Cate Blanchett, Kate Winslet and more sign open letter against AI deepfakes",
@@ -1835,44 +1979,12 @@
       "published": "2026-12-01T19:51:07+00:00"
     },
     {
-      "title": "Cate Blanchett, Kate Winslet and more sign open letter against AI deepfakes",
-      "link": "https://globalnews.ca/news/12173723/cate-blanchett-kate-winslet-open-letter-combat-ai-deepfakes/",
-      "source": "Global News",
-      "category": "politics",
-      "summary": "The open letter from actors' union Equity calls on the U.K. government 'to combat unauthorised and malicious artificial intelligence-generated digital replicas.'",
-      "published": "2026-12-01T19:51:07+00:00"
-    },
-    {
-      "title": "Olivia Smith fires Canada past Mexico and into W Championship final",
-      "link": "https://www.cbc.ca/sports/soccer/canada-mexico-concacaf-w-championship-semifinals-recap-9.7444277?cmp=rss",
-      "source": "CBC Sports",
-      "category": "sports",
-      "summary": "Olivia Smith scored in the 71st minute to send Canada to final of the CONCACAF W Championship with a 1-0 victory over Mexico in the semifinals on Tuesday.",
-      "published": "2026-12-01T19:46:05+00:00"
-    },
-    {
       "title": "AutoInference launches with $8 million to get corporate AI costs under control",
       "link": "https://betakit.com/autoinference-launches-with-8-million-to-get-corporate-ai-costs-under-control/",
       "source": "BetaKit",
       "category": "technology",
       "summary": "The Vector Institute spinout has set out to make AI inference more autonomous. The post AutoInference launches with $8 million to get corporate AI costs under control first appeared on BetaKit.",
       "published": "2026-12-01T19:31:39+00:00"
-    },
-    {
-      "title": "S&P/TSX composite up in late-morning trading, U.S. stock markets also higher",
-      "link": "https://www.moneysense.ca/news/canada-stock-index-tsx-us-market-dec-1-2026/",
-      "source": "MoneySense",
-      "category": "markets",
-      "summary": "Canada's main stock index was up in late-morning trading on Tuesday, while U.S. markets also move higher. Find out more. The post S&P/TSX composite up in late-morning trading, U.S. stock markets also higher appeared…",
-      "published": "2026-12-01T19:30:30+00:00"
-    },
-    {
-      "title": "Former chief trade negotiator warns of 'danger spots' in Canada's U.S. strategy",
-      "link": "https://www.cbc.ca/news/politics/steve-verheul-chat-9.7444091?cmp=rss",
-      "source": "CBC News",
-      "category": "politics",
-      "summary": "Canada's former chief trade negotiator Steve Verheul expressed concerns over the country's approach to securing a U.S. trade agreement, including the possibility of accepting baseline tariffs on some sectors that he…",
-      "published": "2026-12-01T19:22:52+00:00"
     },
     {
       "title": "Major League Baseball locks out players amid battle over salary cap proposal",
@@ -1883,28 +1995,12 @@
       "published": "2026-12-01T19:21:27+00:00"
     },
     {
-      "title": "The hidden costs of a breast cancer diagnosis in Canada",
-      "link": "https://www.moneysense.ca/columns/breast-cancer-diagnosis-hidden-costs-canada/",
-      "source": "MoneySense",
-      "category": "markets",
-      "summary": "After a breast cancer diagnosis, provincial health plans cover most treatment in Canada, but they don't replace lost income. There's much more to consider. The post The hidden costs of a breast cancer diagnosis in…",
-      "published": "2026-12-01T19:07:38+00:00"
-    },
-    {
       "title": "Humi’s co-founder wants to do health benefits differently with new startup Zemma",
       "link": "https://betakit.com/humis-co-founder-wants-to-do-health-benefits-differently-with-new-startup-zemma/",
       "source": "BetaKit",
       "category": "technology",
       "summary": "Kevin Kliman hopes to change how benefits work as he looks to build a company that avoids the VC grind. The post Humi’s co-founder wants to do health benefits differently with new startup Zemma first appeared on BetaKit.",
       "published": "2026-12-01T18:23:34+00:00"
-    },
-    {
-      "title": "Legendary investor Warren Buffett dead at 96",
-      "link": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093?cmp=rss",
-      "source": "CBC News",
-      "category": "world",
-      "summary": "Berkshire Hathaway said on Tuesday that legendary ‌investor and former CEO Warren Buffett ​had died at the ​age of 96.",
-      "published": "2026-12-01T18:19:27+00:00"
     },
     {
       "title": "Legendary investor Warren Buffett dead at 96",
@@ -1939,38 +2035,6 @@
       "published": "2026-12-01T16:22:33+00:00"
     },
     {
-      "title": "Federal government announces 'significant reforms' to northern food subsidy program",
-      "link": "https://www.cbc.ca/news/canada/north/federal-government-announces-significant-reforms-to-northern-food-subsidy-program-9.7443675?cmp=rss",
-      "source": "CBC News",
-      "category": "politics",
-      "summary": "The federal government announced changes to the long-derided Nutrition North food subsidy program, expanding its eligibility and introducing new transparency and governance measures.",
-      "published": "2026-12-01T15:31:00+00:00"
-    },
-    {
-      "title": "I was rescued by boat but heavy rain ruined my car",
-      "link": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "science",
-      "summary": "Ryan Nimmo was one of nearly 200 people who had to be rescued on Monday afternoon when water levels rose to about 6ft (1.8m) at Queen's Drive Retail Park in Kilmarnock.",
-      "published": "2026-12-01T15:28:54+00:00"
-    },
-    {
-      "title": "AI-assisted cyberattack breached Canada’s military export system, government says",
-      "link": "https://betakit.com/ai-assisted-cyberattack-appears-to-have-breached-canadas-military-export-system-government-says/",
-      "source": "BetaKit",
-      "category": "technology",
-      "summary": "Feds say they might take some public websites and services offline to apply security patches. The post AI-assisted cyberattack breached Canada’s military export system, government says first appeared on BetaKit.",
-      "published": "2026-12-01T15:16:16+00:00"
-    },
-    {
-      "title": "How Canadian finance teams are turning unpredictable AI spend into an operational edge",
-      "link": "https://betakit.com/how-canadian-finance-teams-are-turning-unpredictable-ai-spend-into-an-operational-edge/",
-      "source": "BetaKit",
-      "category": "technology",
-      "summary": "As AI costs grow harder to predict, Float helps finance teams track spending and focus on business decisions. The post How Canadian finance teams are turning unpredictable AI spend into an operational edge first…",
-      "published": "2026-12-01T15:00:00+00:00"
-    },
-    {
       "title": "What is Artex? Experts warn AI-powered hacking is cheap, fast and easy",
       "link": "https://www.cbc.ca/news/business/artex-ai-government-hack-cyberattack-9.7443558?cmp=rss",
       "source": "CBC News",
@@ -2003,14 +2067,6 @@
       "published": "2026-12-01T14:00:46+00:00"
     },
     {
-      "title": "How Nvidia became a money-making machine worth trillions",
-      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "technology",
-      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-      "published": "2026-12-01T10:22:28+00:00"
-    },
-    {
       "title": "New 'Chonk Finder' app maps neighbourhood cats in cities around the world",
       "link": "https://www.cbc.ca/news/canada/british-columbia/chonk-finder-cat-app-victoria-b-c-9.7439828?cmp=rss",
       "source": "CBC News",
@@ -2041,14 +2097,6 @@
       "category": "science",
       "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a…",
       "published": "2026-12-01T07:56:20+00:00"
-    },
-    {
-      "title": "At least 125,000 files stolen from Global Affairs Canada system in cyberattack",
-      "link": "https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930?cmp=rss",
-      "source": "CBC News",
-      "category": "politics",
-      "summary": "",
-      "published": "2026-12-01T07:38:41+00:00"
     },
     {
       "title": "Scientists discover how Viagra may help stop cancer from spreading",
@@ -2113,70 +2161,6 @@
       "category": "medical",
       "summary": "Manitoba doctors say a serious case of kidney injury has been potentially linked to commercial plasma collection.",
       "published": "2026-11-30T22:26:21+00:00"
-    },
-    {
-      "title": "Federal government says it has detected suspected AI-assisted cyberattack, may take some services offline",
-      "link": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795?cmp=rss",
-      "source": "CBC News",
-      "category": "markets",
-      "summary": "The federal government has detected unauthorized activity on its digital networks in recent weeks by hackers who appear ‌to be using AI-enabled tools, the Office of the Chief Information Officer said on Monday.",
-      "published": "2026-11-30T21:38:53+00:00"
-    },
-    {
-      "title": "Kelly Osbourne reveals why she ended engagement with Sid Wilson",
-      "link": "https://globalnews.ca/news/12171887/kelly-osbourne-reveals-why-ended-sid-wilson-engagement/",
-      "source": "Global News",
-      "category": "entertainment",
-      "summary": "Sid Wilson proposed to Kelly Osbourne on the same night that her father Ozzy took the stage for his farewell performance with Black Sabbath before a crowd of 40,000 people.",
-      "published": "2026-11-30T21:00:40+00:00"
-    },
-    {
-      "title": "Harry Styles fan hospitalized after falling from balcony at Melbourne show",
-      "link": "https://globalnews.ca/news/12171546/harry-styles-fan-hospitalized-fall-from-balcony-melbourne-concert/",
-      "source": "Global News",
-      "category": "entertainment",
-      "summary": "The woman, who is believed to be in her 30s, was at the show at Marvel Stadium in Australia on Saturday when she sat on a railing while talking with her friends.",
-      "published": "2026-11-30T19:08:29+00:00"
-    },
-    {
-      "title": "A weekend of earthquakes rattled the Pacific Coast. Does that mean the 'Big One' is closer?",
-      "link": "https://www.cbc.ca/news/canada/british-columbia/earthquake-pacific-coast-preparation-9.7442057?cmp=rss",
-      "source": "CBC News",
-      "category": "technology",
-      "summary": "A series of earthquakes rattling the Pacific Coast over the weekend may have some people wondering whether the long-feared \"Big One\" is getting closer.",
-      "published": "2026-11-30T17:34:29+00:00"
-    },
-    {
-      "title": "Swimmer finds 'holy grail' Lego octopus 3 decades after cargo ship spill",
-      "link": "https://www.cbc.ca/radio/asithappens/lego-octopus-9.7442349?cmp=rss",
-      "source": "CBC News",
-      "category": "technology",
-      "summary": "A sea swimmer found a rare octopus washed up on the shores of the English Channel. A rare Lego octopus, to be specific.",
-      "published": "2026-11-30T17:30:00+00:00"
-    },
-    {
-      "title": "WWE wrestler Bronson Reed dead at 38 ‘due to medical complications’",
-      "link": "https://globalnews.ca/news/12171322/wwe-bronson-reed-dead/",
-      "source": "Global News",
-      "category": "entertainment",
-      "summary": "Bronson Reed last performed at the WWE Crown Jewel event in Saudi Arabia on Nov. 7, where he was thrown off the stage during a match with WWE star Oba Femi.",
-      "published": "2026-11-30T17:01:52+00:00"
-    },
-    {
-      "title": "Ebola Bundibugyo treatment and prevention trials could deliver results in 3 weeks",
-      "link": "https://www.cbc.ca/news/health/ebola-bundibugyo-treatment-9.7442376?cmp=rss",
-      "source": "CBC News",
-      "category": "medical",
-      "summary": "Two pivotal trials testing treatments and preventive drugs for Ebola Bundibugyo virus in the Democratic Republic of Congo could deliver results in as little as three weeks, the joint lead of the trials told Reuters. The…",
-      "published": "2026-11-30T17:01:42+00:00"
-    },
-    {
-      "title": "Air Canada, Amazon, Ticketmaster and Walmart all say they're not using surveillance pricing",
-      "link": "https://www.cbc.ca/news/business/surveillance-pricing-air-canada-amazon-ticketmaster-walmart-9.7442275?cmp=rss",
-      "source": "CBC News",
-      "category": "markets",
-      "summary": "Representatives from the major companies appeared in front of a government committee on Monday investigating the use of AI to set prices. While some of them said their companies use AI as part of how they determine a…",
-      "published": "2026-11-30T16:52:34+00:00"
     }
   ]
 }
