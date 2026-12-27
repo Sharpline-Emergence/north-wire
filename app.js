@@ -212,6 +212,42 @@ refreshBtn.addEventListener('click', () => {
   loadData();
 });
 
+// Small message at the bottom of the screen, so a tap on Share always gets a
+// visible response (most desktop browsers have no share menu of their own).
+let toastTimer;
+function showToast(message) {
+  let toast = document.getElementById('toast');
+  if (!toast) {
+    toast = document.createElement('div');
+    toast.id = 'toast';
+    toast.className = 'toast';
+    toast.setAttribute('role', 'status');
+    document.body.appendChild(toast);
+    void toast.offsetWidth; // lets the first fade-in animate
+  }
+  toast.textContent = message;
+  toast.classList.add('is-visible');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 3000);
+}
+
+async function copyLink(url) {
+  try {
+    await navigator.clipboard.writeText(url);
+    return true;
+  } catch (e) { /* blocked or unsupported: try the older method */ }
+  const box = document.createElement('textarea');
+  box.value = url;
+  box.setAttribute('readonly', '');
+  box.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+  document.body.appendChild(box);
+  box.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) { /* stays false */ }
+  box.remove();
+  return ok;
+}
+
 async function shareArticle(btn) {
   const url = btn.dataset.link;
   const title = btn.dataset.title;
@@ -219,22 +255,27 @@ async function shareArticle(btn) {
   if (navigator.share) {
     try {
       await navigator.share({ title, url });
-    } catch (e) { /* user cancelled — no-op */ }
-    return;
+      return;
+    } catch (e) {
+      if (e.name === 'AbortError') return; // user closed the share menu
+      // Share menu failed to open: fall through and copy the link instead.
+    }
   }
 
-  try {
-    await navigator.clipboard.writeText(url);
-    const original = btn.innerHTML;
-    btn.innerHTML = CHECK_ICON;
-    btn.classList.add('is-copied');
-    btn.setAttribute('aria-label', 'Link copied');
-    setTimeout(() => {
-      btn.innerHTML = original;
-      btn.classList.remove('is-copied');
-      btn.setAttribute('aria-label', 'Share this article');
-    }, 1500);
-  } catch (e) { /* clipboard unavailable — no-op */ }
+  const copied = await copyLink(url);
+  btn.focus({ preventScroll: true });
+  if (!copied) {
+    showToast("Couldn't copy the link. Right-click the headline to copy it.");
+    return;
+  }
+  showToast('Link copied. Paste it anywhere to share.');
+  btn.innerHTML = CHECK_ICON;
+  btn.classList.add('is-copied');
+  clearTimeout(btn.resetTimer);
+  btn.resetTimer = setTimeout(() => {
+    btn.innerHTML = SHARE_ICON;
+    btn.classList.remove('is-copied');
+  }, 3000);
 }
 
 feedEl.addEventListener('click', (e) => {

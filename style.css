@@ -297,6 +297,30 @@ body {
 .share-btn:focus-visible { outline: 2px solid var(--spruce-light); outline-offset: 2px; }
 .share-btn.is-copied { color: var(--spruce-light); }
 
+/* "Link copied" message */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  transform: translate(-50%, 12px);
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  box-sizing: border-box;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: var(--spruce);
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(18, 49, 40, 0.3);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 1000;
+}
+.toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+
 .card-summary {
   font-size: 14.5px;
   line-height: 1.5;
