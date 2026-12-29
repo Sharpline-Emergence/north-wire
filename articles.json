@@ -1,16 +1,264 @@
 {
-  "generated_at": "2026-12-28T22:07:33.667378+00:00",
-  "article_count": 155,
+  "generated_at": "2026-12-29T10:07:25.931452+00:00",
+  "article_count": 157,
   "articles": [
     {
-      "title": "Leafs hold first practice since Hiller’s firing",
+      "title": "Defence carries the day for Raptors",
+      "link": "https://globalnews.ca/news/12208828/defence-carries-the-day-for-raptors/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "The three-pointer still isn't dropping for the Toronto Raptors, they're struggling at the free-throw line in their own arena, and their two best players are still hurt.",
+      "published": "2026-12-29T10:02:10+00:00"
+    },
+    {
+      "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+      "link": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "medical",
+      "summary": "Access to drug prevention education often depends on where a young person goes to school.",
+      "published": "2026-12-29T09:30:00+00:00"
+    },
+    {
+      "title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+      "link": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "medical",
+      "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
+      "published": "2026-12-29T09:30:00+00:00"
+    },
+    {
+      "title": "3 questions about drug and addiction policy to watch",
+      "link": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "medical",
+      "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+      "published": "2026-12-29T09:30:00+00:00"
+    },
+    {
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "published": "2026-12-29T09:13:04+00:00"
+    },
+    {
+      "title": "Bruins and Oilers take the ice for non-conference matchup",
+      "link": "https://globalnews.ca/news/12208811/bruins-and-oilers-take-the-ice-for-non-conference-matchup/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "Edmonton Oilers (28-9-4, in the Pacific Division) vs. Boston Bruins (21-17-1, in the Atlantic Division)",
+      "published": "2026-12-29T09:12:27+00:00"
+    },
+    {
+      "title": "Wildlife shelter to honour farmer",
+      "link": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "science",
+      "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+      "published": "2026-12-29T08:11:52+00:00"
+    },
+    {
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "link": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "science",
+      "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+      "published": "2026-12-29T06:58:34+00:00"
+    },
+    {
+      "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
+      "link": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "medical",
+      "summary": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
+      "published": "2026-12-29T05:30:00+00:00"
+    },
+    {
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "published": "2026-12-29T05:11:42+00:00"
+    },
+    {
+      "title": "A stolen copy of Copernicus's landmark work recovered after nearly 30 years",
+      "link": "https://www.cbc.ca/radio/asithappens/nicolaus-copernicus-book-missing-lost-and-found-9.7475895?cmp=rss",
+      "source": "CBC News",
+      "category": "technology",
+      "summary": "Nearly three decades after it vanished from a Polish library, a rare first-edition copy of a book published in 1543 that forever changed how humanity understood the universe has been recovered and returned to its home…",
+      "published": "2026-12-29T04:00:00+00:00"
+    },
+    {
+      "title": "Why does South Korea get a fancier Tim Hortons than Canada?",
+      "link": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960?cmp=rss",
+      "source": "CBC News",
+      "category": "markets",
+      "summary": "Tim Hortons is a premium café in South Korea, with freshly baked doughnuts and elaborate Canadian-themed restaurants.",
+      "published": "2026-12-29T04:00:00+00:00"
+    },
+    {
+      "title": "White nationalist recruitment posters not welcome in Victoria, says B.C. couple",
+      "link": "https://www.cbc.ca/news/white-nationalist-posters-victoria-bc-hate-speech-9.7474924?cmp=rss",
+      "source": "CBC News",
+      "category": "bc",
+      "summary": "A Victoria, B.C., couple were shocked to find dozens of white nationalist posters taped to hydro poles in their neighbourhood days before Christmas. They tore a handful down and reported it to police.",
+      "published": "2026-12-29T04:00:00+00:00"
+    },
+    {
+      "title": "Kenya Lionesses women's hockey team to make international debut at Canadian festival",
+      "link": "https://www.cbc.ca/sports/kenya-lionesses-womens-hockey-program-9.7474370?cmp=rss",
+      "source": "CBC Sports",
+      "category": "sports",
+      "summary": "Kenya's girls and women's ice hockey program, dubbed the Lionesses, just got started in 2025, but it's already thriving with more than 30 participants. The young players view hockey as a way to transform their lives,…",
+      "published": "2026-12-29T04:00:00+00:00"
+    },
+    {
+      "title": "RJ Barrett leads Raptors past Pelicans 108-95",
+      "link": "https://globalnews.ca/news/12208686/rj-barrett-leads-raptors-past-pelicans-108-95/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "RJ Barrett of Mississauga, Ont., led all scorers with 27 points as the Toronto Raptors routed the New Orleans Pelicans 108-95 on Monday to snap a three-game losing skid.",
+      "published": "2026-12-29T03:12:49+00:00"
+    },
+    {
+      "title": "Celebrini helps Sharks record seventh straight win",
+      "link": "https://globalnews.ca/news/12208669/celebrini-helps-sharks-record-seventh-straight-win/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "Macklin Celebrini scored a goal and added an assist to set a new franchise mark and lead the San Jose Sharks to a 5-0 victory over the Winnipeg Jets at Canada Life Centre on Monday.",
+      "published": "2026-12-29T02:56:59+00:00"
+    },
+    {
+      "title": "Chychrun scores, Ovechkin reaches 1,700 points as Capitals top Oilers 4-2",
+      "link": "https://globalnews.ca/news/12208664/chychrun-scores-in-his-return-and-ovechkin-reaches-1700-points-as-the-capitals-top-the-oilers-4-2/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "WASHINGTON (AP) — Jakob Chychrun scored in his first game back from an upper-body injury, Alex Ovechkin earned his 1,700th point, and the Washington Capitals beat Connor McDavid and Edmonton 4-2 on Monday night,…",
+      "published": "2026-12-29T02:53:06+00:00"
+    },
+    {
+      "title": "Schultz, Hamilton lead Canada past Latvia 8-1",
+      "link": "https://globalnews.ca/news/12208639/schultz-hamilton-lead-canada-past-latvia/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "Maddox Schultz received a text message from a number he didn't recognize last week.",
+      "published": "2026-12-29T01:56:58+00:00"
+    },
+    {
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "technology",
+      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "published": "2026-12-29T01:44:59+00:00"
+    },
+    {
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+      "published": "2026-12-29T01:01:47+00:00"
+    },
+    {
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "published": "2026-12-29T00:02:30+00:00"
+    },
+    {
+      "title": "Special avalanche warning extended for Alberta, BC interior due to high slide risk",
+      "link": "https://globalnews.ca/news/12208556/alberta-bc-special-avalanche-warning/",
+      "source": "Global News",
+      "category": "bc",
+      "summary": "Avalanche Canada says the warning includes Kananaskis Country and all of Alberta's national mountain parks, including Waterton, Banff and Jasper.",
+      "published": "2026-12-28T23:33:13+00:00"
+    },
+    {
+      "title": "Special avalanche warning extended for Alberta, BC interior due to high slide risk",
+      "link": "https://globalnews.ca/news/12208556/alberta-bc-special-avalanche-warning/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "Avalanche Canada says the warning includes Kananaskis Country and all of Alberta's national mountain parks, including Waterton, Banff and Jasper.",
+      "published": "2026-12-28T23:33:13+00:00"
+    },
+    {
+      "title": "BoC’s Macklem ‘more comfortable’ with current rates as inflation cools",
+      "link": "https://globalnews.ca/news/12208495/bank-of-canada-no-more-interest-hikes-tiff-macklem/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "Tiff Macklem wouldn't say what's next for him, but he appeared to rule out a jump into politics like former governor and current prime minister, Mark Carney.",
+      "published": "2026-12-28T23:12:00+00:00"
+    },
+    {
+      "title": "Alberta RCMP hunting for suspect in 2 shooting near High Prairie",
+      "link": "https://globalnews.ca/news/12208506/high-prairie-shootings-suspect-manhunt/",
+      "source": "Global News",
+      "category": "canada",
+      "summary": "Alberta RCMP are searching for a 21-year-old man on the run who allegedly shot a 16-year-old and attempted to ambush officers in the High Prairie area near Slave Lake.",
+      "published": "2026-12-28T22:50:45+00:00"
+    },
+    {
+      "title": "Vancouver demonstrators condemn U.S. strikes on Cuba",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-protest-usa-airstrike-cuba-9.7476128?cmp=rss",
+      "source": "CBC News",
+      "category": "bc",
+      "summary": "Dozens of demonstrators rallied outside the U.S. consulate in downtown Vancouver on Monday night to raise their voices against the American strike against Cuba.",
+      "published": "2026-12-28T22:50:03+00:00"
+    },
+    {
+      "title": "Avalanche warning for B.C., Alta. extended into new year",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/avalanche-bc-alberta-extended-coastal-flood-warning-9.7476124?cmp=rss",
+      "source": "CBC News",
+      "category": "bc",
+      "summary": "Avalanche Canada is extending its warning for backcountry recreationalists in the B.C. Interior and Alberta until Jan. 4.",
+      "published": "2026-12-28T22:04:23+00:00"
+    },
+    {
+      "title": "News of the day: Nova Scotia’s big bet, 2027’s margin of error, Arctic defence’s moment, oilpatch dealmaker predictions and more",
+      "link": "https://financialpost.com/news/news-of-the-day-nova-scotias-big-bet-2027s-margin-of-error-arctic-defences-moment-oilpatch-dealmaker-predictions-and-more/",
+      "source": "Financial Post",
+      "category": "markets",
+      "summary": "Catch up on the stories we’re following today",
+      "published": "2026-12-28T22:03:11+00:00"
+    },
+    {
+      "title": "Gallant eager to get started with Maple Leafs",
       "link": "https://globalnews.ca/news/12208500/leafs-hold-first-practice-since-hillers-firing/",
       "source": "Global News",
       "category": "canada",
-      "summary": "The Toronto Maple Leafs held their first practice Monday since the firing of head coach Jim Hiller, with his replacement not on the ice.",
+      "summary": "New Toronto Maple Leafs head coach Gerard Gallant knows his last-place club has its work cut out for it over the second half of the NHL season.",
       "published": "2026-12-28T21:46:46+00:00"
     },
     {
+      "title": "Protesters hit streets around the world after U.S. strikes on Cuba",
+      "link": "https://www.cbc.ca/player/play/9.7476113?cmp=rss",
+      "source": "CBC News",
+      "category": "world",
+      "summary": "Demonstrations took place from Ottawa to Paris to Istanbul on Monday in response to overnight U.S. strikes on Cuban military facilities, with many demanding 'Hands off Cuba.' In Santiago, Chile, opposing groups of…",
+      "published": "2026-12-28T21:16:40+00:00"
+    },
+    {
+      "title": "Schultz scores hat trick as Canada wins 8-1 over Latvia at world junior hockey championship",
+      "link": "https://www.cbc.ca/news/canada/edmonton/canada-latvia-world-junior-hockey-schultz-9.7475887?cmp=rss",
+      "source": "CBC News",
+      "category": "canada",
+      "summary": "Maddox Schultz scored three times and added an assist as Canada trounced Latvia 8-1 at the world junior hockey championship Monday.",
+      "published": "2026-12-28T21:08:17+00:00"
+    },
+    {
+      "title": "Schultz scores hat trick as Canada routs Latvia at world junior hockey championship",
+      "link": "https://www.cbc.ca/news/canada/edmonton/canada-latvia-world-junior-hockey-schultz-9.7475887?cmp=rss",
+      "source": "CBC Sports",
+      "category": "sports",
+      "summary": "Maddox Schultz scored three times and added an assist as Canada trounced Latvia 8-1 at the world junior hockey championship Monday.",
+      "published": "2026-12-28T21:08:17+00:00"
+    },
+    {
       "title": "Canadian Blood Services urges walk-ins amid cyberattack online bookings outage",
       "link": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/",
       "source": "Global News",
@@ -19,68 +267,68 @@
       "published": "2026-12-28T20:51:58+00:00"
     },
     {
-      "title": "Canadian Blood Services urges walk-ins amid cyberattack online bookings outage",
-      "link": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "The organization issued the call Monday, saying appointment systems remain offline temporarily and so they're asking eligible donors to walk in and donate this week.",
-      "published": "2026-12-28T20:51:58+00:00"
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "published": "2026-12-28T20:03:17+00:00"
     },
     {
-      "title": "Man fatally shot by police outside west Edmonton bar, ASIRT investigating",
-      "link": "https://globalnews.ca/news/12208426/west-edmonton-fatal-police-shooting-asirt-december-2026/",
-      "source": "Global News",
+      "title": "Parrot lost on Christmas returned safely by Good Samaritan",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/parrot-lost-christmas-victoria-9.7476040?cmp=rss",
+      "source": "CBC News",
       "category": "canada",
-      "summary": "Edmonton police said officers were called to a bar in the Britannia Youngstown neighbourhood after a man refused to leave and allegedly was threatening staff.",
-      "published": "2026-12-28T20:45:15+00:00"
+      "summary": "A Victoria man who says he lost his parrot on Christmas Day says he's feeling relieved after it was returned by a Good Samaritan.",
+      "published": "2026-12-28T20:00:00+00:00"
     },
     {
-      "title": "Most Canadians have taken out cash in case of cyberattack: poll",
-      "link": "https://globalnews.ca/news/12207731/cash-on-hand-cyberattack-polling/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "Numerous cyberattacks have hit governments, hospitals, banks and other services with the federal government urging Canadians to have cash on hand for emergencies.",
-      "published": "2026-12-28T20:12:20+00:00"
+      "title": "Parrot lost on Christmas returned safely by Good Samaritan",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/parrot-lost-christmas-victoria-9.7476040?cmp=rss",
+      "source": "CBC News",
+      "category": "bc",
+      "summary": "A Victoria man who says he lost his parrot on Christmas Day says he's feeling relieved after it was returned by a Good Samaritan.",
+      "published": "2026-12-28T20:00:00+00:00"
     },
     {
-      "title": "Strathmore urges people to avoid temporary water line after snowmobile strike",
-      "link": "https://globalnews.ca/news/12208408/strathmore-temporary-water-line-warning/",
-      "source": "Global News",
+      "title": "New Toronto Maple Leafs coach Gerard Gallant eager to get started",
+      "link": "https://www.cbc.ca/sports/hockey/nhl/toronto-maple-leafs-gerard-gallant-9.7476077?cmp=rss",
+      "source": "CBC News",
       "category": "canada",
-      "summary": "Strathmore says the temporary line is obscured by snow and carries highly pressurized water, warning damage to the pipe could prove fatal and leave the town without water.",
-      "published": "2026-12-28T19:50:46+00:00"
+      "summary": "New Toronto Maple Leafs head coach Gerard Gallant knows his last-place club has its work cut out for it over the second half of the NHL season. He's looking forward to the challenge of trying to turn things around.",
+      "published": "2026-12-28T19:51:26+00:00"
     },
     {
-      "title": "McDavid scores in OT, Oilers beat Blue Jackets 4-3 for fourth straight win",
-      "link": "https://globalnews.ca/news/12208403/edmonton-oilers-columbus-blue-jackets-december-27/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "Connor McDavid scored on a power play in overtime and had two assists as the Edmonton Oilers beat the Columbus Blue Jackets 4-3 Sunday for their fourth straight victory.",
-      "published": "2026-12-28T19:35:16+00:00"
+      "title": "New Toronto Maple Leafs coach Gerard Gallant eager to get started",
+      "link": "https://www.cbc.ca/sports/hockey/nhl/toronto-maple-leafs-gerard-gallant-9.7476077?cmp=rss",
+      "source": "CBC Sports",
+      "category": "sports",
+      "summary": "New Toronto Maple Leafs head coach Gerard Gallant knows his last-place club has its work cut out for it over the second half of the NHL season. He's looking forward to the challenge of trying to turn things around.",
+      "published": "2026-12-28T19:51:26+00:00"
     },
     {
-      "title": "Raptors’ Barnes resumes on-court activities",
-      "link": "https://globalnews.ca/news/12208398/raptors-barnes-resumes-on-court-activities/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "Toronto Raptors star Scottie Barnes has resumed on-court activities as part of his return-to-play progression, the NBA team said Monday.",
-      "published": "2026-12-28T19:28:43+00:00"
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "world",
+      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "published": "2026-12-28T19:00:14+00:00"
     },
     {
-      "title": "4 Calgary businesses temporarily closed after fire in Marda Loop",
-      "link": "https://globalnews.ca/news/12205060/4-calgary-businesses-temporarily-closed-after-fire-in-marda-loop/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "The fire impacted four businesses: Marda Loop Barbershop, Globefish Marda Loop Sushi & Izakaya, a gym, and Good Natured — a pet supply shop that just opened in early December.",
-      "published": "2026-12-28T19:05:21+00:00"
+      "title": "Prince Rupert, B.C., lab workers sign first collective agreement with SGS Minerals",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/prince-rupert-lab-workers-collective-agreement-sgs-minerals-9.7476010?cmp=rss",
+      "source": "CBC News",
+      "category": "bc",
+      "summary": "A small group of workers got their Christmas wish in Prince Rupert last week. Under International Longshore and Warehouse Union (ILWU) Local 505, four SGS Minerals employees and one casual employee signed their first…",
+      "published": "2026-12-28T18:53:28+00:00"
     },
     {
-      "title": "Team Canada defeats Switzerland 7-3 in World Juniors opener",
-      "link": "https://globalnews.ca/news/12207854/team-canada-switzerland-7-3-in-world-juniors-opener/",
-      "source": "Global News",
-      "category": "canada",
-      "summary": "Canada is off to a strong start at the IIHF World Juniors tournament where in the opening game on Saturday, the home team took victory over Switzerland 7-3.",
-      "published": "2026-12-28T18:58:46+00:00"
+      "title": "B.C. forests minister outlines top priorities for struggling industry",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/bc-forests-minister-kiel-giddens-plans-2027-9.7475973?cmp=rss",
+      "source": "CBC News",
+      "category": "bc",
+      "summary": "B.C.'s Forests Minister Kiel Giddens says heading into 2027 he will be focused on strengthening access to fibre supply and simplifying permit approvals to help the struggling industry.",
+      "published": "2026-12-28T18:43:00+00:00"
     },
     {
       "title": "Vancouver Island, parts of southern B.C. under wind and coastal flooding warnings",
@@ -91,12 +339,28 @@
       "published": "2026-12-28T18:22:29+00:00"
     },
     {
-      "title": "Vancouver Island, parts of southern B.C. under wind and coastal flooding warnings",
-      "link": "https://globalnews.ca/news/12208310/vancouver-island-parts-of-southern-b-c-under-wind-and-coastal-flooding-warnings/",
-      "source": "Global News",
+      "title": "Fungus among us: Community science project builds mushroom map of B.C.",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/bc-mushroom-mycomap-fungus-9.7475911?cmp=rss",
+      "source": "CBC News",
+      "category": "bc",
+      "summary": "There is fungus among us here in British Columbia — and a new community science initiative aims to figure out just how much, and what kinds of fungi are in the province.",
+      "published": "2026-12-28T18:18:31+00:00"
+    },
+    {
+      "title": "U.S. strikes on Cuba bring duelling demonstrations in Ottawa",
+      "link": "https://www.cbc.ca/news/canada/ottawa/us-strikes-cuba-ottawa-demonstrations-9.7475760?cmp=rss",
+      "source": "CBC News",
       "category": "canada",
-      "summary": "BC Hydro says 250 customers, mainly in the north of Vancouver Island, remain without power following the storm this past weekend, which also cancelled multiple ferry sailings.",
-      "published": "2026-12-28T18:22:29+00:00"
+      "summary": "",
+      "published": "2026-12-28T18:01:40+00:00"
+    },
+    {
+      "title": "Christmas storm in N.B. caused heavy grocery-store losses in rural community",
+      "link": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-christmas-storm-yellow-warning-9.7475904?cmp=rss",
+      "source": "CBC News",
+      "category": "canada",
+      "summary": "St. George's Independent grocery story lost significant amounts of dairy and frozen food during the power outages caused by a Christmas storm. Now Eastern Charlotte is bacing for another storm starting Monday evening,…",
+      "published": "2026-12-28T17:29:42+00:00"
     },
     {
       "title": "Haida Gwaii’s famous ‘Balance Rock’ knocked over from its foundation",
@@ -171,20 +435,12 @@
       "published": "2026-12-28T15:03:21+00:00"
     },
     {
-      "title": "1 pedestrian dead, child and driver seriously hurt in Montreal after car veers into park",
+      "title": "3 dead, including father, 1-year-old daughter, after car veers into park in Montreal",
       "link": "https://www.cbc.ca/news/canada/montreal/collision-pedestrian-cote-des-neiges-9.7475820?cmp=rss",
       "source": "CBC News",
       "category": "canada",
-      "summary": "Montreal police say an 85-year-old driver hit two pedestrians, a 36-year-old man and a four-year-old child, after his vehicle veered into Macdonald Park in the city's Côte-des-Neiges–Notre-Dame-de-Grâce borough. The…",
+      "summary": "Montreal police say an 85-year-old driver hit two pedestrians, a 36-year-old man and his one-year-old daughter, after his vehicle veered into Macdonald Park in the city's Côte-des-Neiges–Notre-Dame-de-Grâce borough. The…",
       "published": "2026-12-28T14:57:44+00:00"
-    },
-    {
-      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-      "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "world",
-      "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
-      "published": "2026-12-28T14:47:15+00:00"
     },
     {
       "title": "Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say",
@@ -209,14 +465,6 @@
       "category": "sports",
       "summary": "Toronto Raptors star Scottie Barnes has resumed on-court activities as part of his return-to-play progression, the NBA team said Monday.",
       "published": "2026-12-28T14:35:25+00:00"
-    },
-    {
-      "title": "Why has the US launched an attack on Cuba?",
-      "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "world",
-      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-      "published": "2026-12-28T14:19:07+00:00"
     },
     {
       "title": "'Fireball' meteor shower to end the year and start 2027",
@@ -371,22 +619,6 @@
       "published": "2026-12-28T11:00:00+00:00"
     },
     {
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "world",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "published": "2026-12-28T10:58:53+00:00"
-    },
-    {
-      "title": "PWHL star Marie-Philip Poulin named The Canadian Press female athlete of the year",
-      "link": "https://www.cbc.ca/sports/hockey/cp-female-athlete-of-year-marie-philip-poulin-9.7475623?cmp=rss",
-      "source": "CBC News",
-      "category": "canada",
-      "summary": "Marie-Philip Poulin, dubbed \"Captain Clutch\" for her performances in championship hockey games, has been named female athlete of the year by The Canadian Press.",
-      "published": "2026-12-28T10:25:59+00:00"
-    },
-    {
       "title": "PWHL star Marie-Philip Poulin named The Canadian Press female athlete of the year",
       "link": "https://www.cbc.ca/sports/hockey/cp-female-athlete-of-year-marie-philip-poulin-9.7475623?cmp=rss",
       "source": "CBC Sports",
@@ -507,7 +739,7 @@
       "published": "2026-12-28T08:00:00+00:00"
     },
     {
-      "title": "Japan executes man who stabbed 19 people in a care home",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
       "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "world",
@@ -529,14 +761,6 @@
       "category": "sports",
       "summary": "The Toronto Maple Leafs fired its first-year head coach on Sunday night as the Original Six franchise languishes in the Eastern Conference basement with a 12-21-7 record, including seven straight losses.",
       "published": "2026-12-28T06:08:02+00:00"
-    },
-    {
-      "title": "Sask. residents still grappling with aftermath of spring, summer floods",
-      "link": "https://www.cbc.ca/news/canada/saskatchewan/sask-residents-still-grappling-with-aftermath-of-floods-9.7462623?cmp=rss",
-      "source": "CBC News",
-      "category": "canada",
-      "summary": "Flooding impacted several communities in Saskatchewan this spring and summer, damaging homes and businesses, and isolating some communities due to washed out roads. Some are still dealing with the aftermath months after…",
-      "published": "2026-12-28T06:00:00+00:00"
     },
     {
       "title": "How some B.C. school districts are pushing back on SOGI 123",
@@ -579,22 +803,6 @@
       "published": "2026-12-28T04:00:00+00:00"
     },
     {
-      "title": "Why Canada was 'that girl' in 2026",
-      "link": "https://www.cbc.ca/news/entertainment/canada-pop-culture-2026-heated-rivalry-nathan-fielder-9.7461250?cmp=rss",
-      "source": "CBC News",
-      "category": "bc",
-      "summary": "Here's a look at the defining Canadian pop culture moments that had the world talking in 2026.",
-      "published": "2026-12-28T04:00:00+00:00"
-    },
-    {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "world",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "published": "2026-12-28T03:37:58+00:00"
-    },
-    {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
@@ -635,14 +843,6 @@
       "published": "2026-12-28T00:00:00+00:00"
     },
     {
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "world",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "published": "2026-12-27T23:05:52+00:00"
-    },
-    {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -678,14 +878,6 @@
       "title": "Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk",
       "link": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-international-space-station-9.7475458?cmp=rss",
       "source": "CBC News",
-      "category": "canada",
-      "summary": "During their latest spacewalk, Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon successfully removed a faulty pump weighing about 350 kilograms and bolted into place a spare that had been delivered to the…",
-      "published": "2026-12-27T21:16:33+00:00"
-    },
-    {
-      "title": "Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk",
-      "link": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-international-space-station-9.7475458?cmp=rss",
-      "source": "CBC News",
       "category": "technology",
       "summary": "During their latest spacewalk, Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon successfully removed a faulty pump weighing about 350 kilograms and bolted into place a spare that had been delivered to the…",
       "published": "2026-12-27T21:16:33+00:00"
@@ -699,28 +891,12 @@
       "published": "2026-12-27T20:38:02+00:00"
     },
     {
-      "title": "Powerful B.C. storm topples Haida Gwaii's beloved Balance Rock",
-      "link": "https://www.cbc.ca/news/canada/british-columbia/haida-gwaii-s-beloved-balance-rock-toppled-amid-b-c-storm-9.7475439?cmp=rss",
-      "source": "CBC News",
-      "category": "bc",
-      "summary": "A powerful Boxing Day storm that battered British Columbia's coast has toppled one of Haida Gwaii's most recognizable natural landmarks, Balance Rock. The massive boulder had rested on the tip of a much smaller rock…",
-      "published": "2026-12-27T19:49:16+00:00"
-    },
-    {
       "title": "Mlýnkova, Guilday and Edwards score goals for Sea Lions in 3-1 win over Sirens",
       "link": "https://www.cbc.ca/sports/hockey/pwhl/san-jose-sea-lions-new-york-sirens-recap-dec27-9.7475437?cmp=rss",
       "source": "CBC Sports",
       "category": "sports",
       "summary": "Natalie Mlýnkova and Rory Guilday scored second-period goals, Laila Edwards added a goal for San Jose and the Sea Lions beat the New York Sirens 3-1 on Sunday for their second consecutive win.",
       "published": "2026-12-27T19:33:52+00:00"
-    },
-    {
-      "title": "'You don't quit': Malhotra's meteoric rise continuing with Canada at world juniors",
-      "link": "https://www.cbc.ca/sports/hockey/canada-caleb-malhotra-world-juniors-rise-9.7475434?cmp=rss",
-      "source": "CBC News",
-      "category": "bc",
-      "summary": "Caleb Malhotra picked up a goal and an assist in Canada's 7-3 victory over Switzerland to open the world junior hockey championship Saturday. The 18-year-old from Toronto's lightning-quick push in a condensed time frame…",
-      "published": "2026-12-27T19:16:20+00:00"
     },
     {
       "title": "'You don't quit': Malhotra's meteoric rise continuing with Canada at world juniors",
@@ -747,14 +923,6 @@
       "published": "2026-12-27T18:20:29+00:00"
     },
     {
-      "title": "Vancouver Island volunteers step up after 900 Christmas dinners spoil overnight",
-      "link": "https://www.cbc.ca/news/canada/british-columbia/volunteers-help-out-after-broken-freezer-spoiled-a-b-c-charity-s-christmas-dinner-9.7475400?cmp=rss",
-      "source": "CBC News",
-      "category": "bc",
-      "summary": "A Vancouver Island charity is crediting the kindness of its volunteers after a turkey dinner meant for nearly one thousand people was ruined due to a broken freezer.",
-      "published": "2026-12-27T17:57:21+00:00"
-    },
-    {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -763,28 +931,12 @@
       "published": "2026-12-27T17:51:10+00:00"
     },
     {
-      "title": "More storm threat, flooding risk for B.C. coast as thousands remain without power",
-      "link": "https://www.cbc.ca/news/canada/british-columbia/stormy-weather-causes-prolonged-power-outages-9.7475386?cmp=rss",
-      "source": "CBC News",
-      "category": "bc",
-      "summary": "Stormy, wet weather has caused prolonged power outages in coastal communities across B.C. over the weekend as coastal communities brace for another round of strong winds and an increased risk of flooding.",
-      "published": "2026-12-27T17:43:20+00:00"
-    },
-    {
       "title": "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
       "link": "https://www.cbc.ca/news/canada/manitoba/downtown-winnipeg-tim-hortons-closing-dine-in-security-9.7475374?cmp=rss",
       "source": "CBC News",
       "category": "canada",
       "summary": "Management at the Tim Hortons at 240 Graham Ave. posted signage over the weekend detailing the change in dining options, stating customers will no longer be able to dine in but that the full menu would still be…",
       "published": "2026-12-27T17:07:21+00:00"
-    },
-    {
-      "title": "Ringette teams descend on Guelph for University Challenge Cup",
-      "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/ringette-teams-descend-on-guelph-for-university-challenge-cup-9.7475378?cmp=rss",
-      "source": "CBC Sports",
-      "category": "sports",
-      "summary": "The University of Guelph is welcoming 16 university-level ringette teams from across Canada this week for the 2026 University Challenge Cup.",
-      "published": "2026-12-27T17:07:17+00:00"
     },
     {
       "title": "Historic Paris BHV department store closes after 170 years",
@@ -803,36 +955,12 @@
       "published": "2026-12-27T16:00:10+00:00"
     },
     {
-      "title": "Wembanyama ruled out of Spurs' matchup with Hawks after spraining ankle against the Knicks",
-      "link": "https://www.cbc.ca/sports/basketball/nba/wembenyama-injury-atlanta-hawks-9.7475359?cmp=rss",
-      "source": "CBC Sports",
-      "category": "sports",
-      "summary": "San Antonio star Victor Wembanyama will not play Sunday against the Atlanta Hawks after spraining his left ankle during the Spurs' victory over the New York Knicks on Christmas.",
-      "published": "2026-12-27T14:37:53+00:00"
-    },
-    {
-      "title": "Kamloops, B.C., man found in stolen truck 5 days after being sentenced for previous theft",
-      "link": "https://www.cbc.ca/news/canada/british-columbia/kamloops-man-stolen-truck-arrest-9.7475303?cmp=rss",
-      "source": "CBC News",
-      "category": "bc",
-      "summary": "Kamloops RCMP said their crime reduction unit arrested a prolific offender over the holidays just five days after being sentenced in relation to another motor vehicle theft.",
-      "published": "2026-12-27T14:10:30+00:00"
-    },
-    {
       "title": "Tropical bird sighting brings hundreds to couple’s Metro Vancouver backyard",
       "link": "https://globalnews.ca/news/12207405/painted-bunting-sighting-vancouver/",
       "source": "Global News",
       "category": "bc",
       "summary": "Cory and Samantha McKay said they first spotted the red, blue and yellow painted bunting in their yard on Dec. 21. It has returned every day for the past five days.",
       "published": "2026-12-27T14:08:33+00:00"
-    },
-    {
-      "title": "What has, and hasn't, changed about owning a home in your 30s",
-      "link": "https://www.cbc.ca/news/canada/british-columbia/home-owning-30s-vancouver-9.7193218?cmp=rss",
-      "source": "CBC News",
-      "category": "bc",
-      "summary": "New Statistics Canada data confirms what has long been known — millennials today are more likely to live with their parents and less likely to own homes than baby boomers were at the same age. But the data also offers…",
-      "published": "2026-12-27T14:00:00+00:00"
     },
     {
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -867,28 +995,12 @@
       "published": "2026-12-27T12:21:07+00:00"
     },
     {
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "world",
-      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "published": "2026-12-27T12:01:12+00:00"
-    },
-    {
       "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
       "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
       "source": "Science Daily",
       "category": "science",
       "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults…",
       "published": "2026-12-27T11:03:59+00:00"
-    },
-    {
-      "title": "Toronto-area mall reopens after disturbances, fights by over 200 youths prompted Boxing Day closure: police",
-      "link": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss",
-      "source": "CBC News",
-      "category": "canada",
-      "summary": "Square One Shopping Centre closed early on Boxing Day after over 200 youths started fights and caused disturbances over 'several hours,' Peel police say. The Mississauga mall reopened as usual on Sunday with a…",
-      "published": "2026-12-27T09:49:28+00:00"
     },
     {
       "title": "The sky's the limit - what can you do with a school that cost £1?",
@@ -977,14 +1089,6 @@
       "category": "science",
       "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire…",
       "published": "2026-12-27T06:04:16+00:00"
-    },
-    {
-      "title": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
-      "link": "https://www.cbc.ca/news/canada/manitoba/winnipeg-jets-jersey-northern-lights-9.7474017?cmp=rss",
-      "source": "CBC News",
-      "category": "canada",
-      "summary": "The newest Winnipeg Jets alternate jersey has its roots in northern Manitoba — and in First Nations tradition. A painting by a Cree artist, and the northern lights, helped inspire the jersey.",
-      "published": "2026-12-27T06:00:00+00:00"
     },
     {
       "title": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
@@ -1099,28 +1203,12 @@
       "published": "2026-12-26T16:21:55+00:00"
     },
     {
-      "title": "Cleanup continues nationwide following Christmas Day storms",
-      "link": "https://globalnews.ca/news/12207228/atlantic-canada-chrirtmas-storms-power-returns/",
-      "source": "Global News",
-      "category": "bc",
-      "summary": "At the height of the rainy, windy Christmas Day weather, power was knocked out for more than 70,000 customers across all four Atlantic provinces.",
-      "published": "2026-12-26T15:24:14+00:00"
-    },
-    {
       "title": "US storm continues to disrupt holiday travel",
       "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
       "category": "science",
       "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
       "published": "2026-12-26T15:12:08+00:00"
-    },
-    {
-      "title": "Leslie's OT winner lifts Charge past Victoire for 3-2 victory",
-      "link": "https://www.cbc.ca/sports/hockey/pwhl/pwhl-on-boxing-day-ottawa-charge-montreal-victoire-9.7475028?cmp=rss",
-      "source": "CBC Sports",
-      "category": "sports",
-      "summary": "Rebecca Leslie scored 50 seconds into overtime as the Ottawa Charge defeated the Montreal Victoire 3-2 in a Walter Cup final rematch on Saturday at Place Bell.",
-      "published": "2026-12-26T14:02:04+00:00"
     },
     {
       "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
@@ -1169,78 +1257,6 @@
       "category": "world",
       "summary": "Iraq put its security and military forces on the highest alert on Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and threatened business partners…",
       "published": "2026-12-26T10:38:10+00:00"
-    },
-    {
-      "title": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
-      "link": "https://www.cbc.ca/news/politics/canadians-claim-ev-rebates-november-9.7474995?cmp=rss",
-      "source": "CBC News",
-      "category": "politics",
-      "summary": "Canadians claimed more than $460 million in electric vehicle rebates this year since Ottawa reinstated its subsidy program, but sales through 2026 were still slow.",
-      "published": "2026-12-26T10:04:17+00:00"
-    },
-    {
-      "title": "5 Dilemmas Facing Luxury Hotel Companies in 2027",
-      "link": "https://skift.com/2026/12/26/5-dilemmas-facing-luxury-hotel-companies-in-2027/",
-      "source": "Skift",
-      "category": "travel",
-      "summary": "Luxury hotel groups want to grow without compromising their brands’ exclusivity or pricing power. The choices in 2026 on brands, ownership, revenue, and AI set up five dilemmas for 2027.",
-      "published": "2026-12-26T09:00:00+00:00"
-    },
-    {
-      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "source": "Science Daily",
-      "category": "science",
-      "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool…",
-      "published": "2026-12-26T08:54:53+00:00"
-    },
-    {
-      "title": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
-      "link": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971?cmp=rss",
-      "source": "CBC News",
-      "category": "world",
-      "summary": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
-      "published": "2026-12-26T08:22:13+00:00"
-    },
-    {
-      "title": "Congo's Ebola death toll tops 7,000, government says",
-      "link": "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973?cmp=rss",
-      "source": "CBC News",
-      "category": "medical",
-      "summary": "The Ebola outbreak in the Democratic Republic of Congo has killed more than 7,000 people, government data showed on Saturday, as the disease outpaces containment efforts.",
-      "published": "2026-12-26T08:15:23+00:00"
-    },
-    {
-      "title": "Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says",
-      "link": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969?cmp=rss",
-      "source": "CBC News",
-      "category": "world",
-      "summary": "The president of Chad, Mahamat Idriss Déby, said on Saturday that Boko Haram militants who killed 56 Chadian soldiers and wounded 145 others had fled to Niger.",
-      "published": "2026-12-26T05:49:05+00:00"
-    },
-    {
-      "title": "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
-      "link": "https://www.cbc.ca/news/politics/indigenous-services-minister-mandy-gull-masty-2026-9.7462982?cmp=rss",
-      "source": "CBC News",
-      "category": "politics",
-      "summary": "Indigenous Services Minister Mandy Gull-Masty is promising transformational reforms after a whirlwind year and a half in her role that has seen major challenges.",
-      "published": "2026-12-26T04:00:00+00:00"
-    },
-    {
-      "title": "Foreign-trained doctors face many barriers. This program ensures 'medical English' isn't one of them",
-      "link": "https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072?cmp=rss",
-      "source": "CBC News",
-      "category": "medical",
-      "summary": "The process for an internationally-trained physician can be lengthy, expensive, and difficult to navigate. That's why Health Education Language Pro (HELP) was created to help newcomer health-care workers understand…",
-      "published": "2026-12-26T04:00:00+00:00"
-    },
-    {
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "technology",
-      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "published": "2026-12-26T00:15:05+00:00"
     }
   ]
 }
